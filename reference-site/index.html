@@ -1,0 +1,1172 @@
+<!DOCTYPE html>
+<!--srv-->
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="img/logo.jpg">
+<title>*** GSBTZ OFFICIAL SITE ***</title>
+<style>
+body{margin:0;padding:6px 6px 120px;background:#000080 repeating-linear-gradient(45deg,#000080 0 10px,#000099 10px 20px);color:#0f0;font-family:"Comic Sans MS","Comic Sans",cursive,sans-serif;font-size:15px}
+a{color:#ff0}a:visited{color:#f0f}
+.blink{animation:b .6s steps(1) infinite}@keyframes b{50%{visibility:hidden}}
+.rb{background:linear-gradient(90deg,red,orange,yellow,lime,cyan,blue,magenta,red);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:r 2s linear infinite}
+@keyframes r{to{background-position:200% 0}}
+.shake{display:inline-block;animation:s .3s infinite}@keyframes s{0%{transform:translate(1px,1px)}25%{transform:translate(-2px,1px)}50%{transform:translate(1px,-2px)}75%{transform:translate(-1px,2px)}}
+.spin{display:inline-block;animation:sp 1.5s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}
+.wob{animation:w 1s ease-in-out infinite alternate}@keyframes w{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
+h1{font-family:Impact,"Arial Black",sans-serif;font-size:clamp(40px,10vw,96px);text-align:center;margin:0;letter-spacing:4px;text-shadow:4px 4px 0 #f00,8px 8px 0 #000}
+.box{border:4px ridge #c0c0c0;background:#000;padding:8px;margin:8px auto}
+.hdr{background:#f0f;color:#ff0;font-weight:bold;text-align:center;padding:3px;border:2px outset #fff;font-size:18px}
+.tc{text-align:center}
+marquee{background:#ff0;color:#f00;font-weight:bold;font-size:18px;border-top:3px dashed #f00;border-bottom:3px dashed #f00}
+button,.btn{font:bold 16px "Comic Sans MS",cursive;background:#c0c0c0;border:3px outset #fff;padding:6px 12px;cursor:pointer;color:#000;margin:3px;display:inline-block}
+button:active,.btn:active{border-style:inset}
+#wrap{display:flex;flex-wrap:wrap;gap:8px;max-width:1150px;margin:0 auto;align-items:flex-start}
+.side{flex:0 0 210px}.main{flex:1 1 480px;min-width:0}
+.side img,.top img{max-width:100%;display:block;margin:4px auto;border:4px outset #fff}
+.cap{color:#ff0;font-size:13px;text-align:center}
+.top{display:flex;justify-content:center;align-items:center;gap:6px;background:#000;border:4px ridge #c0c0c0;max-width:1150px;margin:8px auto;padding:4px}
+.top img{width:clamp(70px,16vw,170px);border:0;background:#000}
+.alb{border:3px double #0ff;margin:14px 0;padding:6px;background:#100020;overflow:hidden}
+.alb h2{margin:0 0 6px;color:#ff0;font-size:22px;text-shadow:2px 2px #f00}
+.cov{float:left;width:150px;height:150px;border:4px outset #fff;margin:0 12px 6px 0;object-fit:cover;background:#400}
+.cov.none{display:flex;align-items:center;justify-content:center;color:#f00;font-size:48px}
+.tr{display:block;padding:3px 6px;cursor:pointer;color:#0f0;border-bottom:1px dotted #080}
+.tr:hover{background:#00f;color:#ff0}
+.tr.on{background:#f00;color:#fff;font-weight:bold}
+.tr.on:before{content:"►► "}
+.tr small{color:#8f8}
+#pl{position:fixed;left:0;right:0;bottom:0;background:#c0c0c0;border-top:4px outset #fff;padding:4px 6px;z-index:9;color:#000;font-size:14px}
+#pl audio{width:100%;height:34px}
+.cnt{display:inline-block;background:#000;color:#0f0;font-family:"Courier New",monospace;padding:2px 6px;border:2px inset #888;letter-spacing:3px}
+.wr span{display:inline-block;border:2px outset #fff;background:#c0c0c0;color:#000;padding:2px 6px;margin:2px;font-size:12px}
+hr{border:0;height:6px;background:repeating-linear-gradient(90deg,red 0 10px,yellow 10px 20px,lime 20px 30px,cyan 30px 40px)}
+.gal{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;padding:6px}
+.gal figure{margin:0;width:150px;background:#fff;padding:6px 6px 2px;border:2px outset #ccc;color:#000;text-align:center;font-size:12px;transform:rotate(-3deg);transition:transform .2s}
+.gal figure:nth-child(even){transform:rotate(3deg)}
+.gal figure:hover{transform:scale(1.25) rotate(0);position:relative;z-index:5}
+.gal img{width:100%;height:170px;object-fit:cover;object-position:50% 25%;display:block}
+.gal figcaption{padding:4px 0;font-weight:bold}
+#bn{position:fixed;width:100px;z-index:50;pointer-events:none;border:3px ridge #fff}
+#scr{position:fixed;inset:0;background:#000;z-index:999;display:none;align-items:center;justify-content:center;flex-direction:column;color:#f00;font:bold 40px Impact,sans-serif;text-align:center}
+#scr img{max-width:92vw;max-height:78vh;animation:s .08s infinite}
+#sber{position:fixed;left:50%;top:18%;transform:translateX(-50%);width:min(340px,92vw);background:linear-gradient(135deg,#21a038,#0b7a2a);color:#fff;border-radius:14px;z-index:300;display:none;box-shadow:0 6px 24px #000;font-family:Arial,sans-serif;padding:14px 16px}
+#sber .sum{font-size:34px;font-weight:bold;margin:6px 0}#sber small{opacity:.8}#sber b{float:right;cursor:pointer;font-size:18px}
+.pz input{font:bold 22px "Comic Sans MS",cursive;width:90px;text-align:center;border:3px inset #888;padding:4px}
+.cm{background:#ffffe0;color:#000;border:2px inset #888;margin:2px 0 8px 18px;padding:4px 8px;font:13px Arial,sans-serif}
+.cm div{border-top:1px dotted #999;padding:3px 0}.cm b{color:#00a}.cm i{color:#888;font-size:11px;margin-left:4px}
+.dup{color:#fa0;margin-left:4px}
+.ib{float:right;font:bold 12px Arial,sans-serif;padding:1px 8px;margin:0 0 2px 6px}
+#info{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);width:min(700px,95vw);max-height:84vh;display:none;flex-direction:column;background:#c0c0c0;border:4px outset #fff;z-index:600;color:#000;font:13px/1.45 Arial,sans-serif;box-shadow:0 0 0 9999px rgba(0,0,0,.55)}
+#info .tt{background:linear-gradient(90deg,#000080,#1084d0);color:#fff;padding:3px 6px;font-weight:bold}
+#info .tt b{float:right;background:#c0c0c0;color:#000;border:2px outset #fff;padding:0 6px;cursor:pointer}
+#info .bd{overflow:auto;padding:8px 14px;background:#fff;margin:4px;border:2px inset #888}
+#info h4{margin:12px 0 3px;font-size:14px}#info h3{margin:0 0 6px;text-align:center}#info p{margin:3px 0;text-align:justify}
+.tp{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:2px}
+.tp button{font:bold 14px Arial,sans-serif;padding:0 9px;border:2px outset #fff;background:#c0c0c0;cursor:pointer}
+.tp input[type=range]{accent-color:#800080}#seek{flex:1 1 140px;min-width:100px}#vol{width:80px}
+.tp .cnt{font-size:12px;letter-spacing:1px}
+.tp .sv{display:inline-flex;align-items:center;gap:4px;font-size:12px;white-space:nowrap}
+.tp .sv input[type=range]{width:90px}.tp .sv b{font-weight:bold}
+#sl{display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;padding:8px 4px}
+#sl .r{display:flex;align-items:center;gap:6px;font-size:13px}
+#sl .r label{flex:0 0 140px;color:#ff0}#sl .r input{flex:1;min-width:60px;accent-color:#f0f}
+#sl .v{flex:0 0 92px;color:#0ff;font:12px "Courier New",monospace}
+@media(max-width:760px){#sl{grid-template-columns:1fr}}
+.gbk{display:flex;gap:8px;text-align:left;background:#100020;border:2px inset #888;padding:6px;margin:6px 0;color:#fff;font-size:13px}
+.gbk img{width:64px;height:64px;object-fit:cover;flex:0 0 64px;border:2px outset #fff}.gbk b{color:#ff0}.gbk i{color:#888;font-size:11px}
+#chat{height:200px;overflow:auto;background:#000;border:2px inset #888;font:12px Arial,sans-serif;color:#0f0;padding:3px;text-align:left}
+#chat .m{margin:2px 0;word-break:break-word}#chat b{color:#ff0}#chat i{color:#888;font-style:normal;font-size:10px}
+.cf input[type=text]{width:100%;box-sizing:border-box;margin:2px 0;font:12px "Comic Sans MS",cursive;padding:3px}
+.cf button{font-size:12px;padding:2px 6px}
+#intro{position:fixed;inset:0;background:#000;z-index:2000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#0f0;text-align:center;padding:10px}
+.pbar{width:min(280px,80vw);height:16px;border:2px inset #888;background:#222}#pbf{height:100%;width:0;background:repeating-linear-gradient(90deg,#0f0 0 8px,#080 8px 10px)}
+.b31 span{display:inline-block;width:88px;height:31px;box-sizing:border-box;border:1px solid #fff;font:bold 10px/11px Arial,sans-serif;text-align:center;padding-top:4px;margin:2px;overflow:hidden}
+.qt{background:#fff;color:#000;padding:6px;font:13px "Courier New",monospace;text-align:left;margin:4px 0;white-space:pre-wrap;word-break:break-word}
+.hp div{display:flex;gap:6px;padding:2px 4px;border-bottom:1px dotted #080;font-size:14px;color:#0f0}.hp b{color:#ff0;flex:0 0 28px}.hp span{margin-left:auto;color:#0ff}
+#gw{position:fixed;inset:0;z-index:1800;display:none;flex-direction:column;align-items:center;justify-content:flex-start;gap:10px;background:#000080 repeating-linear-gradient(45deg,#000080 0 10px,#000099 10px 20px);color:#fff;font-family:"Comic Sans MS","Comic Sans",cursive,sans-serif;padding:8px;overflow:auto;text-align:center}
+#gw:before,#gw:after{content:"";margin:auto}
+#gw .gmq{width:min(1100px,98vw);flex:0 0 auto;background:#ff0;color:#f00;font:bold 18px "Comic Sans MS",cursive;border-top:3px dashed #f00;border-bottom:3px dashed #f00}
+#gw .g1h{flex:0 0 auto;font:clamp(34px,8vw,72px) Impact,"Arial Black",sans-serif;letter-spacing:4px;text-shadow:4px 4px 0 #f00,8px 8px 0 #000}
+.w98{width:min(1100px,98vw);box-sizing:border-box;background:#c0c0c0;border:3px outset #fff;color:#000;text-align:left;flex:0 0 auto}
+.w98t{background:linear-gradient(90deg,#000080,#1084d0);color:#fff;font:bold 14px Arial,sans-serif;padding:3px 4px;display:flex;justify-content:space-between;align-items:center;gap:6px}
+.w98t i{font-style:normal;background:#c0c0c0;color:#000;border:2px outset #fff;width:20px;height:18px;line-height:14px;text-align:center;display:inline-block;margin-left:2px;font-size:12px}
+.w98 .gx{background:#c0c0c0;color:#000;border:2px outset #fff;width:22px;height:20px;font:bold 14px Arial,sans-serif;line-height:12px;cursor:pointer;padding:0;margin-left:2px}
+.w98b{padding:10px;margin:3px;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;background:#000;color:#0f0;border:2px inset #888}
+.gv{position:relative;width:min(1060px,92vw);height:clamp(150px,26vw,230px);overflow:hidden;border:4px ridge #c0c0c0;background:#000;box-shadow:0 0 0 3px #f00,0 0 0 6px #ff0;flex:0 0 auto}
+.gs{display:flex;height:100%;will-change:transform}
+.gc{flex:0 0 var(--cw,190px);width:var(--cw,190px);box-sizing:border-box;border:3px outset #c0c0c0;position:relative;background:#222}
+.gc img{width:100%;height:100%;object-fit:cover;display:block}
+.gc.l{border:3px ridge #ffd700;box-shadow:inset 0 0 14px #ff0}
+.gc.l:before{content:"★";position:absolute;top:1px;left:4px;color:#ff0;font-size:18px;text-shadow:1px 1px #f00;z-index:1}
+.gc span{position:absolute;left:0;right:0;bottom:0;background:#000c;color:#ff0;font:11px "Comic Sans MS",cursive;text-align:center;padding:1px}
+.gm{position:absolute;left:50%;top:0;bottom:0;width:4px;margin-left:-2px;background:#f00;box-shadow:0 0 0 1px #ff0,0 0 10px #f00;z-index:2}
+.gm:before,.gm:after{position:absolute;left:50%;transform:translateX(-50%);color:#f00;text-shadow:0 0 3px #ff0,0 0 3px #ff0;font-size:20px;line-height:20px}
+.gm:before{content:"▼";top:-2px}.gm:after{content:"▲";bottom:-2px}
+.gnote{color:#0ff;font-size:14px}
+.gp{width:min(520px,90vw);height:20px;background:#fff;border:2px inset #888;padding:2px;box-sizing:border-box;flex:0 0 auto}
+.gp i{display:block;height:100%;width:0;background:repeating-linear-gradient(90deg,#000080 0 9px,transparent 9px 12px)}
+#gst{color:#ff0;font-size:14px}
+.gbal{font-size:18px;color:#fff}
+.led{display:inline-block;background:#000;color:#0f0;font:bold 20px "Courier New",monospace;padding:2px 10px;border:2px inset #888;letter-spacing:2px}
+#gmsg{min-height:18px;color:#f66;font-weight:bold;font-size:14px}
+.gb{background:#c0c0c0;color:#000;border:3px outset #fff;border-radius:0;padding:8px 20px;font:bold 17px "Comic Sans MS",cursive;cursor:pointer;margin:2px}
+.gb:active{border-style:inset}.gb:disabled{color:#808080;text-shadow:1px 1px #fff;cursor:default}
+#g1,#g10{font-size:20px}#g10{background:#ffd700}
+.ghint{color:#0ff;font-size:12px;max-width:min(860px,92vw)}
+.gbn{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;align-items:center;font-size:13px;color:#ff0;max-width:min(900px,92vw)}
+#gpr{background:#fff;color:#000;border:2px inset #888;font:13px "Comic Sans MS",cursive;width:110px;padding:5px}
+.mini{display:flex;gap:4px;flex-wrap:wrap;justify-content:center;max-width:92vw}.mini img{width:64px;height:36px;object-fit:cover;border:2px outset #c0c0c0}.mini img.l{border-color:#ff0}
+.gfoot{font-size:12px;color:#ccc;flex:0 0 auto}.gfoot a{color:#ff0}
+#gr{position:fixed;inset:0;background:rgba(0,0,0,.82);display:none;align-items:center;justify-content:center;z-index:5;cursor:pointer;padding:8px;overflow:auto}
+#gr .rw{width:min(800px,96vw);margin:auto}
+#gr .rb2{gap:6px}
+#gr .big{max-width:100%;max-height:50vh;border:6px ridge #c0c0c0}#gr.l .big{border-color:#ffd700;box-shadow:0 0 0 4px #f0f}
+#gr .nm{font:bold clamp(22px,4vw,36px) Impact,"Arial Black",sans-serif;letter-spacing:2px}
+#gr .dupl{color:#0f0;font-size:15px}#gr .hint{font-size:12px;color:#888}
+#gr.l{animation:gfl 1s}@keyframes gfl{0%{background:#fff}100%{background:rgba(0,0,0,.82)}}
+.ggrid{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;max-width:min(1060px,92vw);padding:6px}
+.gg{position:relative;width:150px;box-sizing:border-box;background:#fff;color:#000;padding:5px 5px 2px;border:2px outset #ccc;cursor:pointer;transform:rotate(-2deg);transition:transform .15s}
+.gg:nth-child(even){transform:rotate(2deg)}.gg:hover{transform:scale(1.12) rotate(0);z-index:3}
+.gg.l{border:3px ridge #ffd700;box-shadow:0 0 0 2px #f0f}
+.gg img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.gg.lock{cursor:default;background:#aaa repeating-linear-gradient(45deg,#999 0 6px,#aaa 6px 12px)}.gg.lock:hover{transform:rotate(-2deg)}.gg.lock img{filter:brightness(.1)}
+.gg.lock:after{content:"?";position:absolute;left:5px;right:5px;top:5px;height:calc((150px - 16px) * 9 / 16);display:flex;align-items:center;justify-content:center;font:bold 36px Impact,sans-serif;color:#666}
+.gn{position:absolute;top:-12px;right:-12px;width:48px;height:48px;display:flex;align-items:center;justify-content:center;background:#f00;color:#ff0;font:bold 14px Impact,sans-serif;z-index:2;clip-path:polygon(50% 0,61% 20%,82% 10%,80% 32%,100% 40%,84% 56%,96% 78%,72% 76%,66% 98%,50% 82%,34% 98%,28% 76%,4% 78%,16% 56%,0 40%,20% 32%,18% 10%,39% 20%)}
+.gname{font:bold 12px "Comic Sans MS",cursive;color:#000;padding:3px 0}
+#kd{position:absolute;width:44px;height:44px;z-index:45;cursor:pointer;border:2px solid #fff;border-radius:50%;box-shadow:0 0 8px #000}
+.kp{position:absolute;z-index:46;pointer-events:none;font:bold 22px Impact,sans-serif;color:#ff0;text-shadow:2px 2px #f00;animation:kup .9s forwards}
+@keyframes kup{to{transform:translateY(-44px);opacity:0}}
+#toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:#ffffe1;color:#000;font:bold 13px Tahoma,Arial,sans-serif;padding:8px 14px 8px 38px;border:1px solid #000;box-shadow:3px 3px 0 #0006;z-index:2500;display:none;max-width:90vw;text-align:left}
+#toast:before{content:"i";position:absolute;left:10px;top:7px;background:#2a6bd6;color:#fff;border-radius:50%;width:18px;height:18px;text-align:center;line-height:18px;font:bold 13px Georgia,serif}
+#kd.gold{width:58px;height:58px;border-color:#ffd24a;box-shadow:0 0 16px 5px #ffd24a;filter:sepia(1) saturate(5) brightness(1.15)}
+#fw{position:fixed;inset:0;z-index:2200;background:rgba(0,0,0,.65);display:flex;align-items:center;justify-content:center;padding:8px;overflow:auto}
+.fwin{width:min(660px,98vw);background:#8f1a1f;border:1px solid #400;box-shadow:0 8px 40px #000;font-family:Arial,sans-serif;color:#fff;margin:auto}
+.fwt{background:#fff;color:#222;text-align:center;font:14px "Segoe UI",Arial,sans-serif;padding:4px 8px;border-bottom:1px solid #aaa}
+.fwh{display:flex;align-items:center;justify-content:space-between;padding:10px 12px 2px;gap:8px}
+.fwh h1{margin:0;font:bold 19px Arial,sans-serif;color:#fff;text-align:center;flex:1}
+.fwb{display:grid;grid-template-columns:200px 1fr;gap:12px;padding:8px 12px}
+@media(max-width:620px){.fwb{grid-template-columns:1fr}}
+.lk{width:96px;height:96px;background:#c4262e;position:relative;margin:0 auto 8px;border:1px solid #e66}
+.lk i{position:absolute;display:block}
+.lk .sh{left:28px;top:12px;width:22px;height:30px;border:9px solid #fff;border-bottom:0;border-radius:26px 26px 0 0}
+.lk .bd{left:16px;top:42px;width:64px;height:44px;background:#fff;border-radius:3px}
+.lk .kh{left:42px;top:52px;width:12px;height:12px;background:#8f1a1f;border-radius:50%}
+.lk .ks{left:45px;top:60px;width:6px;height:16px;background:#8f1a1f}
+.tp2{border:1px solid #d44;background:#7e1519;padding:6px 18px 6px 6px;margin-bottom:8px;position:relative;text-align:center}
+.tp2 .lb{color:#ffd400;font-weight:bold;font-size:13px}.tp2 .dt{font-size:12px;margin:3px 0}.tp2 .tl{font-size:13px}
+.tp2 .cd{font:bold 22px "Courier New",monospace;letter-spacing:2px;color:#ecdada;text-shadow:0 0 3px #f66}
+.tp2 .bar{position:absolute;right:4px;top:4px;bottom:4px;width:8px;background:linear-gradient(#2c2,#c22)}
+.fwl a{display:block;color:#9cf;font-size:12px;margin:3px 0 0 4px;text-decoration:underline;cursor:pointer}
+.fwx{background:#fff;color:#000;height:240px;overflow:auto;padding:6px 10px;font:13px/1.35 Arial,sans-serif;border:1px solid #888;text-align:left}
+.fwx h3{margin:6px 0 2px;font:bold 17px Georgia,serif}.fwx p{margin:2px 0 6px}
+.fws{margin:6px 12px;background:#7e1519;border:1px solid #d44;display:flex;align-items:center;gap:8px;padding:6px;flex-wrap:wrap}
+.fws .bdg{background:#f7931a;color:#fff;border-radius:6px;padding:6px 10px;font:bold 12px Arial,sans-serif;text-align:center}
+.fws .ad{flex:1 1 220px;min-width:0}.fws .ad b{display:block;color:#ffd400;font-size:13px;margin-bottom:3px}
+.fws .acc{display:flex;gap:6px}.fws .acc span{flex:1;background:#fff;color:#8f1a1f;font:bold 13px "Courier New",monospace;padding:5px 6px;border:1px solid #888;word-break:break-all}
+.fwbt{display:flex;gap:10px;padding:6px 12px 12px}
+.fwbt button,.fws .acc button{background:#eee;color:#000;border:1px solid #888;padding:8px 6px;font:bold 14px Arial,sans-serif;cursor:pointer}.fwbt button{flex:1}
+.cvs{width:28px;height:28px;object-fit:cover;vertical-align:middle;margin-right:6px;border:1px solid #888}
+.cm{overflow:hidden}.cvl{float:left;width:96px;height:96px;object-fit:cover;border:3px outset #ccc;margin:0 8px 4px 0;background:#000080}
+.cvb{height:34px;width:34px;object-fit:cover;vertical-align:middle;border:2px inset #888;margin-right:4px;background:#000080}
+.tp button.on{border-style:inset;background:#ff0}
+#iebar{max-width:1150px;margin:0 auto 4px;background:#ffffe1;color:#000;border:1px solid #888;padding:4px 8px;font:12px Tahoma,Arial,sans-serif;cursor:pointer;display:flex;align-items:center;gap:8px}
+#iebar span{flex:1}#iebar b{padding:0 6px;cursor:pointer}
+.dlgo{position:fixed;inset:0;z-index:2100;background:rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center;padding:8px}
+.dlg{width:min(480px,96vw)}.dlgb{background:#c0c0c0;color:#000;padding:12px;font:13px Tahoma,Arial,sans-serif;text-align:left}.dlgbt{text-align:center;padding:6px;background:#c0c0c0}
+.cap2{display:inline-block;font:bold 26px "Courier New",monospace;letter-spacing:6px;background:repeating-linear-gradient(45deg,#ccc 0 4px,#eee 4px 8px);padding:2px 8px;text-decoration:line-through;color:#336;transform:skewX(-8deg)}
+.ic{cursor:pointer;padding:2px 4px;font-size:13px;color:#fff;text-align:left}.ic:hover{background:#00f;color:#ff0}
+.hp .me{background:#00c;color:#ff0}
+#ss{position:fixed;inset:0;background:#000;z-index:2300;cursor:none}
+#ssl{position:absolute;font:bold 64px Impact,sans-serif;color:#0f0;text-shadow:0 0 12px currentColor;white-space:nowrap}
+#ssh{position:absolute;bottom:10px;left:0;right:0;text-align:center;color:#555;font:12px Arial,sans-serif}
+#bsod{position:fixed;inset:0;background:#0000aa;color:#fff;z-index:2400;font:15px/1.4 "Courier New",monospace;padding:6vh 6vw;cursor:pointer;overflow:auto}
+body.lv{zoom:1.5;background:#fff!important;color:#000!important}
+body.lv .box,body.lv .alb,body.lv .top{background:#fff!important;color:#000!important;border-color:#000!important}
+body.lv .box *{color:#000!important}body.lv .hdr{background:#000!important;color:#fff!important}
+body.lv *{animation:none!important;text-shadow:none!important}body.lv a{color:#00f!important}
+body.lv .rb{background:none!important;-webkit-text-fill-color:#000!important;color:#000!important}
+.sp{position:fixed;pointer-events:none;z-index:99;font-size:18px;animation:fd .8s forwards}@keyframes fd{to{opacity:0;transform:translateY(25px) rotate(180deg)}}
+#pop{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);width:min(340px,90vw);background:#c0c0c0;border:4px outset #fff;z-index:200;color:#000;text-align:center;display:none}
+#pop .tt{background:linear-gradient(90deg,#000080,#1084d0);color:#fff;text-align:left;padding:2px 4px;font:bold 13px Arial}
+#pop .tt b{float:right;background:#c0c0c0;color:#000;border:2px outset #fff;padding:0 5px;cursor:pointer}
+</style>
+</head>
+<body>
+<div id="toast"></div>
+<div id="gw">
+<marquee class="gmq" scrollamount="8">★★★ ЛОТЕРЕЯ «СОСТАВ GSBTZ» ★★★ ШАНС ЛЕГЕНДАРКИ 0.6% ★★★ КРУТИ — НЕ ПОЖАЛЕЕШЬ ★★★ ВСЕ ПРИЗЫ НЕНАСТОЯЩИЕ ★★★</marquee>
+<div class="g1h"><span class="rb">ГАЧА-РУЛЕТКА</span> <span class="blink" style="color:#ff0;font-size:.35em">NEW!!!</span></div>
+<div class="w98">
+ <div class="w98t"><span>🎰 gacha.exe — Лотерея «Состав GSBTZ»</span><span><i>_</i><i>□</i><button class="gx" id="gClose" title="Закрыть">×</button></span></div>
+ <div class="w98b">
+  <div class="gv" id="gv"><div class="gm"></div><div class="gs" id="gs"></div></div>
+  <div class="gnote">Шанс легендарки: 0.6% · гарантия на каждой 90-й крутке</div>
+  <div class="gp"><i id="gpf"></i></div>
+  <div id="gst"></div>
+  <div class="gbal">🐱 Курдуплики: <b id="gc" class="led">0</b></div>
+  <div id="gmsg"></div>
+  <div><button class="gb" id="g1">Крутить ×1</button> <button class="gb" id="g10">Крутить ×10</button></div>
+  <div class="ghint">Как получить курдуплики: курдуплик на сайте +160 · дослушать трек +320 · дубликат +10 · ежедневный бонус до 400 · завоз раз в час +240 · 10 минут на сайте +40 · опрос +20 · свои ник и сообщение в чате +10 (до 5 в час) · переход на YouTube +100 · промокоды +200 🐱</div>
+  <div class="gbn">
+   <button class="gb" id="gDaily" style="font-size:14px;padding:6px 14px"></button>
+   <button class="gb" id="gSupply" style="font-size:14px;padding:6px 14px"></button>
+   <span id="gAct"></span>
+   <span><input id="gpr" placeholder="промокод" maxlength="20"> <button class="gb" id="gpa" style="font-size:14px;padding:6px 14px">Активировать</button></span></div>
+  <div id="gh" class="mini"></div>
+ </div>
+</div>
+<div class="w98">
+ <div class="w98t"><span>📖 Галерея персонажей.exe (<span id="ggc">0/13</span>)</span><span><i>_</i><i>□</i><i>x</i></span></div>
+ <div class="w98b"><div class="ggrid" id="gg"></div></div>
+</div>
+<div class="gfoot"><a href="#" id="grs">сбросить счётчик</a> · Best viewed in IE6 1024x768</div>
+<div id="gr"></div></div>
+<div id="intro"><div style="font:bold 40px Impact,sans-serif;color:#f00;text-shadow:3px 3px #ff0">GSBTZ</div>
+<div>Загрузка Flash-ролика... <span id="ip">0</span>%</div><div class="pbar"><div id="pbf"></div></div>
+<div style="font-size:12px;color:#888">Требуется Macromedia Flash Player 8. <span style="color:#00f;text-decoration:underline">Скачать</span> (нет)</div>
+<button id="sk">SKIP INTRO &raquo;</button></div>
+
+<div id="iebar"><span>🛡 Для защиты безопасности Internet Explorer запретил этому сайту установку элемента ActiveX на ваш компьютер. Щёлкните здесь для получения параметров...</span><b id="iex" title="Закрыть">✕</b></div>
+<marquee scrollamount="9">★☆★ ДОБРО ПОЖАЛОВАТЬ НА ОФИЦИАЛЬНЫЙ САЙТ GSBTZ ★☆★ ВСЯ ДИСКОГРАФИЯ ТУТ ★☆★ СКАЧАЙ И ПОСЛУШАЙ ★☆★ НЕ ЗАБУДЬ ПОДПИСАТЬСЯ В ГОСТЕВОЙ ★☆★ СЛАВА СУВОРОВСКОЙ РЕСПУБЛИКЕ ★☆★</marquee>
+
+<div class="top">
+  <img src="img/kick.gif" alt="">
+  <div><img src="img/logo.jpg" alt="" style="width:110px;height:110px;object-fit:cover;border:3px ridge #c0c0c0;display:block;margin:0 auto 4px"><h1><span class="rb">GSBTZ</span></h1>
+  <div class="tc"><span class="blink" style="color:#f00;font-size:22px">!!! DISCOGRAPHY !!!</span> <span class="spin">💿</span> <span class="shake" style="color:#ff0;font-size:22px">NEW!!!</span></div></div>
+  <img src="img/dance.gif" alt="">
+</div>
+
+<div class="tc"><img src="img/pixel.jpg" alt="" style="image-rendering:pixelated;width:min(640px,96%);border:3px ridge #c0c0c0;background:#000"></div>
+<div class="box tc" style="max-width:1150px;border-color:#f00;background:#200">
+  <span class="blink" style="color:#ff0;font-size:22px">►►►</span>
+  <span style="color:#fff;font-size:20px;font-weight:bold">Смотрите полную дискографию на YouTube и ссылку вот эту</span>
+  <span class="blink" style="color:#ff0;font-size:22px">◄◄◄</span><br>
+  <span style="font-size:22px;font-weight:bold"><a href="https://www.youtube.com/@GSBTZ" target="_blank" rel="noopener">https://www.youtube.com/@GSBTZ</a></span>
+</div>
+<div class="tc" style="margin:6px 0"><button class="gb" id="gOpen2" style="background:#ffd24a;color:#5a3b00;font-size:20px">🌠 КРУТИТЬ ГАЧУ 🌠</button></div>
+<div id="wrap">
+  <div class="side">
+    <div class="box"><div class="hdr">★ МАРШАЛ ★</div>
+      <a href="img/marshal.png" target="_blank"><img class="wob" src="img/marshal.png" alt=""></a>
+      <div class="cap blink">ГЕНЕРАЛИССИМУС ЛИНУКСА</div></div>
+    <div class="box"><div class="hdr">ASTRA LINUX</div>
+      <a href="img/astra.png" target="_blank"><img src="img/astra.png" alt=""></a>
+      <div class="cap">сертифицировано ФСТЭК (нет)</div></div>
+    <div class="box"><div class="hdr">СУСЛИК ДНЯ</div>
+      <a href="img/suslik.png" target="_blank"><img src="img/suslik.png" alt=""></a></div>
+    <div class="box"><div class="hdr">МУДРОСТЬ ДНЯ</div>
+      <a href="img/sensei.jpg" target="_blank"><img src="img/sensei.jpg" alt=""></a></div>
+    <div class="box"><div class="hdr">ВИДЕОЗВОНОК</div>
+      <a href="img/miyabe.jpg" target="_blank"><img src="img/miyabe.jpg" alt=""></a><div class="cap">Миябе</div></div>
+    <div class="box"><div class="hdr">ТЕОРИЯ ДНЯ</div>
+      <a href="img/fnaf.jpg" target="_blank"><img src="img/fnaf.jpg" alt=""></a><div class="cap">Теория ФНАФ 100% реально</div></div>
+    <div class="box"><div class="hdr">ПОСЕТИТЕЛЬ ДНЯ</div>
+      <a href="img/foxy.jpg" target="_blank"><img src="img/foxy.jpg" alt=""></a><div class="cap">Он Лисий</div></div>
+    <div class="box"><div class="hdr">ИНФОРМЕР</div><div id="inf" style="font-size:12px;color:#fff;text-align:left;line-height:1.5"></div></div>
+    <div class="box"><div class="hdr">💬 ICQ</div><div id="icq"></div></div>
+    <div class="box tc"><div class="hdr">УТИЛИТЫ</div><button id="bDl">📥 Скачать дискографию</button><button id="bAv">🛡 Проверить на вирусы</button></div>
+    <div class="box"><div class="hdr">📓 ДНЕВНИК</div><div style="font-size:12px;color:#fff;text-align:left;line-height:1.5"><b style="color:#ff0">Настроение:</b> <span id="ljmood">бредовое</span><br><b style="color:#ff0">Музыка:</b> <span id="ljm">(тишина)</span></div></div>
+    <div class="box tc"><div class="hdr" style="background:#f00">РЕКЛАМА!!!</div>
+      <a href="img/watch.jpg" target="_blank"><img src="img/watch.jpg" alt=""></a>
+      <div class="blink" style="color:#ff0;font-size:18px">Крутые часы купить за 1000 рублей!!!</div>
+      <button onclick="alert('Корзина пуста (часы закончились)')">ЗАКАЗАТЬ</button></div>
+  </div>
+
+  <div class="main">
+    <div class="box">
+      <div class="hdr" id="stt">▼ ЗАГРУЗКА ДИСКОГРАФИИ... ▼</div>
+      <div id="st" style="color:#ff0;margin:6px 0;text-align:center"></div>
+      <div id="manual" class="tc" style="display:none">
+        <p style="color:#fff">Автозагрузка не сработала (открыт файл напрямую, а не через сервер?).<br>Запусти <b>update_playlist.bat</b> (обновит список треков), потом обнови страницу. Или выбери музыку руками:</p>
+        <label class="btn">📁 ВЫБРАТЬ ПАПКУ<input id="fd" type="file" webkitdirectory multiple hidden></label>
+        <label class="btn">🎵 ВЫБРАТЬ ФАЙЛЫ<input id="ff" type="file" accept=".mp3,.ogg,.oga,.opus,.wav,audio/*" multiple hidden></label>
+      </div>
+      <div class="tc" style="color:#0ff"><label><input type="checkbox" id="only"> только артист «GSBTZ»</label> &nbsp; <label><input type="checkbox" id="dd"> прятать повторы</label></div>
+    </div>
+    <div class="box"><div class="hdr">🎛 ПАНЕЛЬ УПРАВЛЕНИЯ ЗВУКОМ «ULTRA SOUND 2006» 🎛</div>
+      <div id="sl"></div>
+      <div class="cap" id="slmsg" style="color:#0f0">Все ползунки сертифицированы и ничего не делают (кроме одного).</div>
+      <div class="tc"><img src="img/civic.jpg" alt="" style="width:150px;margin-top:6px;border:3px outset #fff"><div class="cap">Основной режим работы панели</div></div></div>
+    <div id="out"></div>
+    <div class="box"><div class="hdr">★ СОСТАВ / ДРУЗЬЯ САЙТА ★</div>
+      <div class="gal">
+        <figure><img src="img/femboy.jpg" alt=""><figcaption>Фембойчик Ваня</figcaption></figure>
+        <figure><img src="img/coffee.jpg" alt=""><figcaption>Вильям Дефо ебнулся и пошёл пить кофе</figcaption></figure>
+        <figure><img src="img/gamivan.jpg" alt=""><figcaption>Гамиван попал в тюрьму</figcaption></figure>
+        <figure><img src="img/mines.jpg" alt=""><figcaption>Работает на шахтах гений</figcaption></figure>
+        <figure><img src="img/egor.png" alt=""><figcaption>Егор</figcaption></figure>
+        <figure><img src="img/silverplate.png" alt=""><figcaption>Ваня Сильверпластин</figcaption></figure>
+      </div></div>
+    <div class="box"><div class="hdr"><span class="blink">🔒 СЕКРЕТНО 🔒</span> ОППЫ GSBTZ</div>
+      <a href="img/lime.png" target="_blank"><img src="img/lime.png" alt="" style="width:100%;display:block;margin:4px 0;border:4px outset #fff;box-sizing:border-box"></a>
+      <div class="cap">ЦЕЛЬ: уничтожить, дискредитировать, забыть</div></div>
+    <div class="box"><div class="hdr">☠ ГАЛЕРЕЯ УЖАСОВ ☠</div>
+      <div class="gal">
+        <figure><img src="img/farquaad.jpg" alt=""><figcaption>Смотрите! Вот ему ноги сломаю!</figcaption></figure>
+        <figure><img src="img/skyline.jpg" alt=""><figcaption>Покатался</figcaption></figure>
+        <figure><img src="img/pistol.jpg" alt=""><figcaption>Почему это не Пистолетов</figcaption></figure>
+        <figure><img src="img/bebey.jpg" alt=""><figcaption>Бебей</figcaption></figure>
+        <figure><img src="img/ohno.jpg" alt=""><figcaption>Оу ноу</figcaption></figure>
+        <figure><img src="img/gaster.jpg" alt=""><figcaption>ВД гастер в дельтаруне</figcaption></figure>
+      </div></div>
+    <div class="box"><div class="hdr">★ ЕЩЁ МЕМЫ ДЛЯ ВАС ★</div>
+      <div class="gal">
+        <figure><img src="img/fish.jpg" alt=""><figcaption>Детей поймали</figcaption></figure>
+        <figure><img src="img/frown.jpg" alt=""><figcaption>Бля ну вот чё ты как этот на</figcaption></figure>
+        <figure><img src="img/honest.jpg" alt=""><figcaption>Май хонест ерекшен ту зис информатион</figcaption></figure>
+        <figure><img src="img/sigmus.jpg" alt=""><figcaption>Сигмус</figcaption></figure>
+        <figure><img src="img/spamton.jpg" alt=""><figcaption>Спамтон Г Спамтон</figcaption></figure>
+        <figure><img src="img/tyler.jpg" alt=""><figcaption>Тайно дёрнул</figcaption></figure>
+        <figure><img src="img/rkn_face.jpg" alt=""><figcaption>Почему «ЗАБЛОКИРОВАНО РКН» не работает</figcaption></figure>
+      </div></div>
+    <div class="box tc pz"><div class="hdr">🧠 ЗАДАЧКА ДЛЯ ГЕНИЕВ 🧠</div>
+      <img src="img/puzzle.jpg" alt="" style="width:100%;display:block;margin:6px 0;border:4px outset #fff;box-sizing:border-box">
+      <div style="color:#fff">Правильный ответ = <b style="color:#0f0">+42 000 ₽</b> на Сбербанк!!!<br><span class="blink" style="color:#f00">Неправильный = последствия</span></div>
+      <div style="margin-top:6px"><input id="ans" inputmode="numeric" placeholder="?" onkeydown="if(event.key==='Enter')checkAns()"> <button onclick="checkAns()">ПРОВЕРИТЬ</button></div></div>
+    <div class="box"><div class="hdr">🏆 ХИТ-ПАРАД НЕДЕЛИ 🏆</div><div id="hp" class="hp"></div><div class="cap">обновляется каждый день (честно)</div></div>
+    <div class="box"><div class="hdr">💰 ТОП КУРДУПЛИК-БОГАЧЕЙ</div><div id="lb" class="hp"></div><div class="cap">твой счёт считается по-настоящему</div></div>
+    <div class="box"><div class="hdr">💬 ЦИТАТНИК RUNET</div><div id="qh" class="cap" style="text-align:left"></div><div id="qt" class="qt"></div><div class="tc"><button id="qn">Ещё цитату</button></div></div>
+  </div>
+
+  <div class="side">
+    <div class="box"><div class="hdr">ФЛАГ</div>
+      <a href="img/flag.png" target="_blank"><img src="img/flag.png" alt=""></a>
+      <div class="cap">государственный флаг</div></div>
+    <div class="box"><div class="hdr">ИНВЕНТАРЬ</div>
+      <a href="img/inventory.png" target="_blank"><img src="img/inventory.png" alt=""></a>
+      <div class="cap blink">ВАШ IQ: 3</div></div>
+    <div class="box cf"><div class="hdr">💬 ЧАТ (ШАУТБОКС)</div>
+      <div id="chat"></div>
+      <input type="text" id="cn" maxlength="24" placeholder="ник (пусто = случайный)">
+      <input type="text" id="cm" maxlength="140" placeholder="сообщение (пусто = случайное)">
+      <div class="tc"><button id="cs">Отправить</button></div></div>
+    <div class="box tc"><div class="hdr">ГОЛОСОВАНИЕ</div>
+      <p style="color:#fff">Как вам сайт?</p><div id="poll"></div></div>
+    <div class="box cf"><div class="hdr">ОЛБАНСКИЙ ПЕРЕВОДЧИК</div>
+      <input type="text" id="ol" maxlength="120" placeholder="напиши по-русски">
+      <div id="olo" style="color:#0ff;font-size:13px;min-height:32px;word-break:break-word;text-align:left">превед медвед!</div></div>
+    <div class="box cf"><div class="hdr">ТЕСТ: КТО ТЫ ИЗ GSBTZ?</div>
+      <input type="text" id="tqn" maxlength="20" placeholder="твоё имя">
+      <div class="tc"><button id="tqb">Узнать</button></div>
+      <div id="tqo" style="color:#0ff;font-size:13px;text-align:left"></div></div>
+    <div class="box"><div class="hdr" style="background:#f00">⚠ РОЗЫСК ⚠</div>
+      <a href="img/drunk.jpg" target="_blank"><img src="img/drunk.jpg" alt=""></a>
+      <div class="cap blink">Он пьяный, держите его!!!</div></div>
+    <div class="box"><div class="hdr">СХЕМА УБЕЖИЩА</div>
+      <a href="img/gaster.jpg" target="_blank"><img src="img/gaster.jpg" alt=""></a></div>
+    <div class="box"><div class="hdr" style="background:#f00">⚡ СРОЧНО ⚡</div>
+      <a href="img/rkn_news.jpg" target="_blank"><img src="img/rkn_news.jpg" alt=""></a></div>
+    <div class="box"><div class="hdr">МНЕНИЕ ЭКСПЕРТА</div>
+      <a href="img/posture.jpg" target="_blank"><img src="img/posture.jpg" alt=""></a><div class="cap">Смотрит вдаль</div></div>
+    <div class="box"><div class="hdr">НОВОСТИ</div>
+      <div style="color:#0f0;font-size:14px;padding:4px"><p>▶ Слово не птичка, шкибиди яичко</p><p>▶ Сайт обновлён!!! (опять)</p><p>▶ Гастер найден, он в яме</p><p>▶ Скоро: форум, чат и ICQ-бот</p><p>▶ Покатался</p></div></div>
+  </div>
+</div>
+
+<div class="box tc" style="max-width:1150px">
+  <hr>
+  <a href="img/kfc_basket.jpg" target="_blank"><img src="img/kfc_basket.jpg" alt="" style="width:100%;max-width:720px;display:block;margin:6px auto 2px;border:4px ridge #fff"></a>
+  <div class="cap" style="margin-bottom:8px">Чемпионат по КФС-баскетболу. Поражение не принимается.</div>
+  <div class="hdr">📖 ГОСТЕВАЯ КНИГА (3 записи)</div>
+  <div class="gbk"><img src="img/fujiwara.jpg" alt=""><div><b>Фудживара Такуми</b> <i>(до того как стал известен)</i><br>Классный сайт! Тофу доставил, пошёл слушать. Тормоза не нужны.</div></div>
+  <div class="gbk"><img src="img/nikitos.jpg" alt=""><div><b>Никитос</b><br>Первый! А если кто-то уже написал, то я второй, но первый по духу.</div></div>
+  <div class="gbk"><img src="img/aliens.jpg" alt=""><div><b>Инопланетяне</b><br>Мы принимаем ваш сигнал. Фольга держит, мысли не читаются. Присылайте ещё Гастера.</div></div>
+  <marquee scrollamount="6" style="background:#000;border:0;color:#0ff"><img src="img/kick.gif" height="50" alt=""> <img src="img/dance.gif" height="50" alt=""> <img src="img/marshal.png" height="50" alt=""> <img src="img/astra.png" height="50" alt=""> <img src="img/suslik.png" height="50" alt=""> <img src="img/dance.gif" height="50" alt=""> <img src="img/kick.gif" height="50" alt=""> <img src="img/bebey.jpg" height="50" alt=""> <img src="img/ohno.jpg" height="50" alt=""> <img src="img/farquaad.jpg" height="50" alt=""> <img src="img/watch.jpg" height="50" alt=""> <img src="img/skyline.jpg" height="50" alt=""> <img src="img/gaster.jpg" height="50" alt=""></marquee>
+  <div>Вы <span class="blink" style="color:#f00">№</span> <span class="cnt" id="cnt">000000</span> посетитель!</div>
+  <p style="font-weight:bold">Смотрите полную дискографию на YouTube: <a href="https://www.youtube.com/@GSBTZ" target="_blank" rel="noopener">https://www.youtube.com/@GSBTZ</a></p>
+  <p><a href="#" onclick="alert('Гостевая временно не работает :(');return false">📖 Гостевая книга</a> | <a href="#" onclick="alert('Форум закрыт на ремонт');return false">💬 Форум</a> | ICQ: 123-456-789</p>
+  <div style="color:#fff;margin:6px 0">◄ <a href="#" class="rg">Пред.</a> | <b style="color:#ff0">ВЕБ-КОЛЬЦО «СУВОРОВСКИЕ САЙТЫ»</b> | <a href="#" class="rg">Случайный</a> | <a href="#" class="rg">След.</a> ►</div>
+  <div class="b31"><span style="background:#000;color:#0f0">Linux<br>inside</span><span style="background:#1e5fb3;color:#fff">Powered by<br>Notepad</span><span style="background:#f90;color:#000">HTML 4.01<br>valid?</span><span style="background:#c00;color:#fff">IE6<br>forever</span><span style="background:#3a3;color:#fff">Winamp<br>rulez</span><span style="background:#808;color:#ff0">ICQ<br>online</span><span style="background:#ff0;color:#f00">Рейтинг<br>Mail.ru</span></div>
+  <p style="margin:6px 0"><a href="#" onclick="alert('Ваш браузер не поддерживает эту функцию :(');return false">Сделать стартовой</a> | <a href="#" onclick="alert('Нажмите Ctrl+D, мы подождём');return false">Добавить в избранное</a> | <a href="#" id="lvLink">👓 Версия для слабовидящих</a></p>
+  <div class="wr"><span>Best viewed in IE6 1024x768</span><span>Powered by Notepad</span><span>Made in Macromedia Flash</span><span>Rambler ТОП-100</span><span>Linux inside</span></div>
+  <p><span class="shake">🚧</span> <span class="blink" style="color:#ff0">САЙТ НА СТАДИИ ПОСТРОЙКИ</span> <span class="shake">🚧</span></p>
+  <p style="color:#888;font-size:12px">© 2006 GSBTZ. Никаких прав не защищено.</p>
+</div>
+
+<img id="bn" src="img/cyberchmo.jpg" alt="">
+<div id="sber"><b onclick="this.parentNode.style.display='none'">×</b><div>🟢 СберБанк Онлайн</div><div style="margin-top:8px">Пополнение</div><div class="sum">+42 000 ₽</div><div>Перевод от GSBTZ Production</div><small>за правильный ответ (деньги ненастоящие, увы)</small></div>
+<div id="scr"><img src="img/scream.jpg" alt=""><div class="blink">ВЫ ПРОИГРАЛИ!!!</div></div>
+<div id="pop"><div class="tt">Windows Security Alert <b onclick="this.parentNode.parentNode.style.display='none'">x</b></div>
+  <p style="padding:6px"><span class="blink" style="color:red;font-size:20px">ПОЗДРАВЛЯЕМ!!!</span><br>Вы <b>1.000.000-й</b> посетитель!<br>Вы выиграли <b>Nokia 3310</b>!</p>
+  <button id="prz">ЗАБРАТЬ ПРИЗ</button></div>
+
+<div id="info"><div class="tt">Информация — GSBTZ <b onclick="document.getElementById('info').style.display='none'">x</b></div>
+<div class="bd">
+<h3>ИНФОРМАЦИЯ О САЙТЕ И ОТКАЗ ОТ ОТВЕТСТВЕННОСТИ</h3>
+<h4>1. Общие положения</h4>
+<p>Настоящий интернет-ресурс (далее — «Сайт») является некоммерческим развлекательным проектом, созданным исключительно в целях юмора, пародии и сатиры на интернет-культуру начала 2000-х годов. Всё содержимое Сайта — тексты, надписи, подписи к изображениям, комментарии, названия, «новости», «объявления», а также «рекламные» и «призовые» блоки — носит вымышленный, шуточный и пародийный характер, не является утверждением о фактах и не должно восприниматься как таковое.</p>
+<p>Сайт не направлен на оскорбление, унижение или дискредитацию каких-либо физических или юридических лиц, групп лиц и организаций. Администрация Сайта (далее — «Администрация») не преследует цели посягательства на честь, достоинство или деловую репутацию кого бы то ни было. Любые совпадения с реальными событиями и лицами, если они имеются, носят случайный характер.</p>
+<h4>2. Изображения</h4>
+<p>Администрация заявляет, что все изображения, размещённые на Сайте, либо созданы (сгенерированы) с использованием нейросетевых и иных графических средств, либо изготовлены и размещены с согласия лиц, изображённых на них, в том числе с соблюдением требований статьи 152.1 Гражданского кодекса Российской Федерации об охране изображения гражданина. Изображения не используются в целях, порочащих изображённых лиц.</p>
+<h4>3. Музыкальные и иные материалы</h4>
+<p>Все аудиозаписи, размещённые на Сайте, носят сугубо развлекательный характер, не предназначены для коммерческого использования и не имеют целью оскорбление кого-либо либо побуждение к противоправным действиям. Прослушивание осуществляется пользователем добровольно и по собственному усмотрению. Названия композиций, подписи и «комментарии» к ним являются шуточными и вымышленными.</p>
+<h4>4. Сторонние товарные знаки, персонажи и образы</h4>
+<p>Названия, логотипы, товарные знаки, персонажи и иные объекты, принадлежащие третьим лицам, упоминаются либо воспроизводятся исключительно в пародийных, шуточных и информационных целях, без извлечения прибыли. Такое использование не означает аффилированности, спонсорства или одобрения со стороны правообладателей, права которых принадлежат их законным владельцам.</p>
+<h4>5. Отсутствие коммерческой деятельности и рекламы</h4>
+<p>На Сайте не осуществляется продажа товаров, работ или услуг; не размещается и не распространяется реклама третьих лиц; не принимаются платежи, пожертвования и платёжные реквизиты. Блоки с пометками «Реклама», «Приз», «Розыгрыш», «+42 000 ₽», «Сбербанк», «Nokia 3310», «Скачать бесплатно» и аналогичные являются элементами пародии на интернет-эстетику, не являются рекламой, публичной офертой или обещанием выплат; денежные средства и призы не выплачиваются и не передаются. Администрация не связана и не аффилирована с организациями, упомянутыми в таких блоках. Ссылка на видеохостинг ведёт на собственный канал авторов и носит информационный характер. «Штрафы», «суд», «тюрьма», «Суворовская Республика» и курдуплики — вымышленные игровые элементы пародии, не имеющие денежной стоимости и не порождающие никаких реальных обязательств.</p>
+<h4>6. Игровая механика «Гача-рулетка», курдуплики и призы</h4>
+<p>Раздел «Гача-рулетка» («Молитва»), а также связанные с ним «курдуплики», «крутки», «легендарки», «ежедневный бонус», «завоз», «промокоды» и «галерея персонажей» являются развлекательной игровой механикой, созданной в пародийных целях.</p>
+<p><b>Курдуплики</b> — вымышленная внутриигровая условная единица. Они не являются деньгами, электронными денежными средствами, цифровой валютой, ценной бумагой или иным имуществом; не могут быть куплены за реальные деньги, проданы, обменены, переданы другим лицам или выведены; не имеют денежного эквивалента. Курдуплики начисляются исключительно за бесплатные действия на Сайте (поиск курдуплика на странице, прослушивание треков, ежедневный бонус, активность на странице, промокоды и иные игровые действия). Внесение денег или иного имущества для участия в механике не требуется и не предусмотрено.</p>
+<p><b>«Призы»</b> (персонажи и предметы) представляют собой изображения, отображаемые на странице. Они не являются товарами, работами, услугами, скидками, купонами или иным материальным либо имущественным выигрышем; никакие выплаты и передача имущества не предусматриваются. Указанные шансы выпадения (в том числе 0,6% для «легендарных» предметов) и гарантия на 90-й крутке носят исключительно игровой характер, а состав предметов, шансы и правила могут быть изменены Администрацией в любое время без уведомления.</p>
+<p>Администрация исходит из того, что данный раздел не предполагает ни внесения платы, ни выплаты выигрыша и потому не является азартной игрой, лотереей, пари или стимулирующим мероприятием. «Штрафы» и отрицательный баланс курдуплик — игровая условность, не порождающая долга или иных обязательств. Игровой прогресс (баланс, коллекция, счётчики, полученные бонусы) хранится локально в браузере пользователя и может быть удалён кнопкой «сбросить счётчик» либо очисткой данных сайта. Рекомендуем относиться к разделу как к шутке и не уделять ему чрезмерного времени.</p>
+<h4>7. Имитации «вирусов», системных сообщений и визуальные эффекты</h4>
+<p>Окна и сообщения, имитирующие работу вредоносного или системного программного обеспечения, являются исключительно визуальными шутками, реализованными внутри самой веб-страницы. К ним относятся, в частности: «антивирус» и «обнаруженные угрозы», «установка элемента ActiveX», «синий экран», «скачивание файла» с обратным отсчётом и капчей, «штрафы», «суд» и «тюрьма» (в том числе окно, стилизованное под сообщения программ-вымогателей), «ошибки загрузки», заставка Flash, скринсейвер, всплывающие окна «ICQ» и «призы».</p>
+<p>Сайт <b>не содержит</b> вирусов, вредоносного кода, программ-вымогателей и шпионских модулей; не устанавливает и не запускает программы на устройстве пользователя; не сканирует, не изменяет, не шифрует, не блокирует и не удаляет файлы и данные пользователя; не получает доступ к камере, микрофону и файлам; не запрашивает платёжные данные и пароли. Все «найденные угрозы», «ошибки», «IP-адрес» и «курсы» в информере являются шуточными значениями: из данных устройства отображаются лишь общедоступные сведения, которые сообщает сам браузер (операционная система, браузер, разрешение экрана), и они никуда не передаются. Кнопка «Копировать» в окне «штрафа» помещает в буфер обмена только вымышленный текст. Любое такое окно закрывается кнопками окна либо обновлением страницы.</p>
+<p>Сайт содержит мигающие элементы, анимацию, внезапно появляющиеся окна и полноэкранные изображения («скримеры»), а также резкие и громкие звуковые эффекты. Если вы чувствительны к таким эффектам (в том числе при фоточувствительности) или находитесь в месте, где громкие звуки неуместны, пожалуйста, воздержитесь от использования Сайта либо убавьте громкость устройства.</p>
+<h4>8. Персональные данные и локальное хранилище</h4>
+<p>Сайт не собирает и не передаёт персональные данные пользователей, не использует файлы cookie и сторонние системы аналитики. «Счётчик посетителей» является декоративным элементом. Файлы, выбранные пользователем вручную, обрабатываются локально в его браузере и никуда не отправляются. Для работы игровых функций и плеера (баланс курдуплик, коллекция, прогресс бонусов, режим случайного порядка треков) Сайт сохраняет данные в локальном хранилище браузера (localStorage) на устройстве пользователя. Эти данные не передаются Администрации и третьим лицам и могут быть удалены пользователем в настройках браузера.</p>
+<h4>9. Ограничение ответственности</h4>
+<p>Материалы Сайта предоставляются «как есть». Администрация не несёт ответственности за субъективное восприятие пользователями юмора и пародии, а также за использование материалов Сайта третьими лицами. Продолжая использование Сайта, пользователь подтверждает, что ознакомлен с настоящей информацией и осознаёт шуточный характер ресурса.</p>
+<h4>10. Обращения заинтересованных лиц</h4>
+<p>Если вы считаете, что какой-либо материал Сайта нарушает ваши права или вы изображены на нём без вашего согласия, свяжитесь с Администрацией через канал <a href="https://www.youtube.com/@GSBTZ" target="_blank" rel="noopener">https://www.youtube.com/@GSBTZ</a>, указав спорный материал и основание обращения. Администрация рассмотрит обращение и в разумный срок удалит или изменит материал.</p>
+<p style="text-align:right;color:#666;font-size:11px">Редакция от 05.11.2026</p>
+</div>
+<div style="text-align:center;padding:2px 0 6px"><button onclick="document.getElementById('info').style.display='none'">Закрыть</button></div></div>
+<div id="pl"><button class="ib" onclick="document.getElementById('info').style.display='flex'">ℹ Информация</button><span id="gbal" style="float:right;font:bold 12px Arial,sans-serif;margin:4px 6px 0">🐱 0</span><button class="ib" id="gOpen">🌠 Молитва</button><img id="npc" class="cvb" alt=""><b>♪ Сейчас играет:</b> <span id="np" class="blink" style="color:#a00">ничего... выбери трек!</span>
+<audio id="au" preload="metadata"></audio>
+<div class="tp"><button id="bPrev" title="Назад">⏮</button><button id="bPlay" title="Играть / пауза">▶</button><button id="bNext" title="Вперёд">⏭</button><button id="bShuf" title="Случайный порядок">🔀</button>
+<input type="range" id="seek" min="0" max="1000" value="0"><span id="tm" class="cnt">0:00 / 0:00</span>
+🔊<input type="range" id="vol" min="0" max="100" value="80"><span class="sv" title="Громкость звуков сайта: гача, скримеры, клики">🔔<b>звуки сайта</b><input type="range" id="sfxvol" min="0" max="100" value="70"><b id="sfxv">70%</b></span></div></div>
+
+<script src="playlist.js"></script>
+<script src="promocodes.js"></script>
+<script>
+var tracks=[],cur=-1,au=document.getElementById('au'),cp=new TextDecoder('windows-1251'),EXT=/\.(mp3|ogg|oga|opus|wav)$/i;
+document.getElementById('cnt').textContent=String(Math.floor(100000+Math.random()*850000));
+
+/* --- понты: хвост из звёздочек, бегущий тайтл, попап --- */
+var ch=['✦','★','✧','☆','♪'],lt=0;
+document.addEventListener('mousemove',function(e){
+  var n=Date.now();if(n-lt<40)return;lt=n;
+  var s=document.createElement('div');s.className='sp';s.textContent=ch[Math.random()*ch.length|0];
+  s.style.left=e.clientX+8+'px';s.style.top=e.clientY+8+'px';s.style.color='hsl('+(n/4%360)+',100%,60%)';
+  document.body.appendChild(s);setTimeout(function(){s.remove()},800);
+});
+var tt='*** GSBTZ OFFICIAL SITE *** ДИСКОГРАФИЯ *** ';setInterval(function(){tt=tt.slice(1)+tt[0];document.title=tt},250);
+setTimeout(function(){document.getElementById('pop').style.display='block'},2500);
+var prz=document.getElementById('prz');
+prz.onmouseover=function(){prz.style.position='relative';prz.style.left=(Math.random()*160-80)+'px';prz.style.top=(Math.random()*40-20)+'px'};
+var scr=document.getElementById('scr'),scrT=0;
+function screamer(ms){
+  scr.style.display='flex';
+  sfx('jumpscare');
+  var d=sfxDur('jumpscare'),wait=(d>0.2)?d*1000:(ms||2400);
+  clearTimeout(scrT);
+  scrT=setTimeout(function(){scr.style.display='none'},wait);
+}
+prz.onclick=function(){document.getElementById('pop').style.display='none';
+  if(Math.random()<0.4){gAdd(200);toast('+200 🐱 Nokia 3310 теперь ваша (нет)')}
+  else screamer()};
+scr.onclick=function(){clearTimeout(scrT);scr.style.display='none'};
+function bounce(el,x,y,vx,vy){(function mv(){var W=innerWidth-el.offsetWidth,H=innerHeight-el.offsetHeight-60;x+=vx;y+=vy;if(x<0||x>W)vx=-vx;if(y<0||y>H)vy=-vy;el.style.left=x+'px';el.style.top=y+'px';requestAnimationFrame(mv)})()}
+bounce(document.getElementById('bn'),60,100,2.2,1.7);
+
+/* --- звуковые эффекты --- */
+var SFX_SRC={drop_leg:'sounds/drop_leg.mp3',drop_o:'sounds/drop_o.mp3',case_click:'sounds/case_click.mp3',jumpscare:'sounds/jumpscare.mp3',virus_screen:'sounds/virus_screen.mp3',meow:'sounds/meow.mp3'};
+var SFX_GAIN={drop_leg:.8,drop_o:4,case_click:20,jumpscare:3,virus_screen:.7,meow:1.3};
+var SFX_BUF={},SFX_AC=null,SFX_MASTER=null,SFX_FALL={};
+var SFX_VOL=.7;
+try{var sfxSaved=localStorage.getItem('sfxvol');if(sfxSaved!==null&&!isNaN(parseInt(sfxSaved,10)))SFX_VOL=Math.max(0,Math.min(1,parseInt(sfxSaved,10)/100))}catch(e){}
+if(location.protocol!=='file:'&&(window.OfflineAudioContext||window.webkitOfflineAudioContext)){
+  try{
+    var sfxOff=new (window.OfflineAudioContext||window.webkitOfflineAudioContext)(2,1,44100);
+    Object.keys(SFX_SRC).forEach(function(k){
+      fetch(SFX_SRC[k]).then(function(r){if(!r.ok)throw 0;return r.arrayBuffer()})
+        .then(function(b){return sfxOff.decodeAudioData(b)})
+        .then(function(buf){SFX_BUF[k]=buf}).catch(function(){});
+    });
+  }catch(e){}
+}
+if(location.protocol==='file:'){
+  Object.keys(SFX_SRC).forEach(function(k){
+    try{var pa=new Audio(SFX_SRC[k]);pa.preload='metadata';SFX_FALL[k]=pa}catch(e){}
+  });
+}
+function sfxKick(){
+  if(!SFX_AC){
+    var C=window.AudioContext||window.webkitAudioContext;if(!C)return;
+    try{SFX_AC=new C()}catch(e){return}
+    try{
+      SFX_MASTER=SFX_AC.createDynamicsCompressor();
+      SFX_MASTER.threshold.value=-6;SFX_MASTER.knee.value=6;SFX_MASTER.ratio.value=8;
+      SFX_MASTER.attack.value=.003;SFX_MASTER.release.value=.25;
+      SFX_MASTER.connect(SFX_AC.destination);
+    }catch(e){SFX_MASTER=SFX_AC.destination}
+  }
+  if(SFX_AC.state==='suspended'){try{var p=SFX_AC.resume();if(p&&p.catch)p.catch(function(){})}catch(e){}}
+}
+['pointerdown','touchstart','keydown'].forEach(function(n){document.addEventListener(n,sfxKick,{passive:true})});
+function sfxDur(k){
+  if(SFX_BUF[k])return SFX_BUF[k].duration||0;
+  var a=SFX_FALL[k];
+  if(a&&isFinite(a.duration)&&a.duration>0)return a.duration;
+  return 0;
+}
+function sfx(k){
+  if(!(SFX_VOL>0))return sfxDur(k);
+  if(SFX_AC&&SFX_AC.state==='running'&&SFX_BUF[k]){
+    try{
+      var s=SFX_AC.createBufferSource(),g=SFX_AC.createGain();
+      s.buffer=SFX_BUF[k];g.gain.value=(SFX_GAIN[k]||1)*SFX_VOL;
+      s.connect(g);g.connect(SFX_MASTER||SFX_AC.destination);s.start(0);
+      return SFX_BUF[k].duration||0;
+    }catch(e){}
+  }
+  var a=SFX_FALL[k];
+  if(!a){try{a=SFX_FALL[k]=new Audio(SFX_SRC[k]);a.preload='auto'}catch(e){return 0}}
+  var gv=SFX_GAIN[k]||1;if(gv>1)gv=1;
+  var d=(isFinite(a.duration)&&a.duration>0)?a.duration:0;
+  try{a.currentTime=0;a.volume=Math.min(1,gv*SFX_VOL);var q=a.play();if(q&&q.catch)q.catch(function(){})}catch(e){}
+  return d;
+}
+/* ползунок громкости звуков сайта */
+function sfxSetVol(v){
+  SFX_VOL=Math.max(0,Math.min(1,v/100));
+  var t=document.getElementById('sfxv');if(t)t.textContent=Math.round(SFX_VOL*100)+'%';
+  try{localStorage.setItem('sfxvol',String(Math.round(SFX_VOL*100)))}catch(e){}
+}
+(function(){
+  var el=document.getElementById('sfxvol');if(!el)return;
+  el.value=Math.round(SFX_VOL*100);
+  var t=document.getElementById('sfxv');if(t)t.textContent=el.value+'%';
+  el.oninput=function(){sfxSetVol(this.value)};
+  el.onchange=function(){if(SFX_VOL>0)sfx('case_click')};
+})();
+
+/* --- чтение тегов: ID3 (mp3), Vorbis/Opus (ogg), wav = по папке/имени --- */
+function sync(b){var n=0;for(var i=0;i<4;i++)n=(n<<7)|(b[i]&127);return n}
+function u32(b,o){return b[o]*16777216+(b[o+1]<<16)+(b[o+2]<<8)+b[o+3]}
+function dec(b,enc){try{
+  if(enc===1){var o=(b[0]===255||b[0]===254)?2:0;return new TextDecoder(b[0]===254&&b[1]===255?'utf-16be':'utf-16le').decode(b.subarray(o))}
+  if(enc===2)return new TextDecoder('utf-16be').decode(b);
+  if(enc===3)return new TextDecoder().decode(b);
+  return cp.decode(b)}catch(e){return''}}
+function clean(s){return s.replace(/\0/g,'').trim()}
+function rt(d){return clean(dec(d.subarray(1),d[0]))}
+function readPic(d,v2){
+  var enc=d[0],p=1,mime='image/jpeg';
+  if(v2){if(String.fromCharCode(d[1],d[2],d[3]).toLowerCase()==='png')mime='image/png';p=4}
+  else{var s=p;while(d[p]!==0&&p<d.length)p++;if(String.fromCharCode.apply(null,d.subarray(s,p)).indexOf('png')>-1)mime='image/png';p++}
+  p++;
+  if(enc===1||enc===2){while(p<d.length-1&&!(d[p]===0&&d[p+1]===0))p+=2;p+=2}else{while(d[p]!==0&&p<d.length)p++;p++}
+  return new Blob([d.subarray(p)],{type:mime});
+}
+async function head(s,a,b){
+  if(s.file)return new Uint8Array(await s.file.slice(a,b).arrayBuffer());
+  var r=await fetch(s.url,{headers:{Range:'bytes='+a+'-'+(b-1)}});
+  var u=new Uint8Array(await r.arrayBuffer());return r.status===200?u.subarray(a,b):u;
+}
+async function tail(s,n){
+  if(s.file)return new Uint8Array(await s.file.slice(Math.max(0,s.file.size-n)).arrayBuffer());
+  var r=await fetch(s.url,{headers:{Range:'bytes=-'+n}}),u=new Uint8Array(await r.arrayBuffer());return u.subarray(Math.max(0,u.length-n));
+}
+function id3v2(b,ver,t){
+  var p=0,idl=ver===2?3:4,hl=ver===2?6:10;
+  while(p+hl<=b.length){
+    var id=String.fromCharCode.apply(null,b.subarray(p,p+idl));if(!/^[A-Z0-9]+$/.test(id))break;
+    var sz=ver===2?(b[p+3]<<16)+(b[p+4]<<8)+b[p+5]:(ver===4?sync(b.subarray(p+4,p+8)):u32(b,p+4));
+    var d=b.subarray(p+hl,p+hl+sz);p+=hl+sz;if(!d.length)continue;
+    if(id==='TIT2'||id==='TT2')t.title=rt(d);
+    else if(id==='TPE1'||id==='TP1')t.artist=rt(d);
+    else if((id==='TPE2'||id==='TP2')&&!t.artist)t.artist=rt(d);
+    else if(id==='TALB'||id==='TAL')t.album=rt(d);
+    else if(id==='TYER'||id==='TDRC'||id==='TYE')t.year=rt(d).slice(0,4);
+    else if(id==='TRCK'||id==='TRK')t.track=parseInt(rt(d))||0;
+    else if((id==='APIC'||id==='PIC')&&!t.pic){try{t.pic=readPic(d,ver===2)}catch(e){}}
+  }
+}
+function vorbis(b,t){
+  var q=-1,i;
+  for(i=0;i<b.length-8;i++){
+    if(b[i]===3&&String.fromCharCode.apply(null,b.subarray(i+1,i+7))==='vorbis'){q=i+7;break}
+    if(b[i]===79&&String.fromCharCode.apply(null,b.subarray(i,i+8))==='OpusTags'){q=i+8;break}
+  }
+  if(q<0)return;
+  var dv=new DataView(b.buffer,b.byteOffset,b.byteLength),u=new TextDecoder();
+  q+=4+dv.getUint32(q,true);var n=dv.getUint32(q,true);q+=4;
+  for(i=0;i<n&&q+4<b.length;i++){
+    var l=dv.getUint32(q,true);q+=4;var s=u.decode(b.subarray(q,q+l));q+=l;
+    var e=s.indexOf('=');if(e<0)continue;var k=s.slice(0,e).toUpperCase(),v=s.slice(e+1).trim();
+    if(k==='TITLE')t.title=v;else if(k==='ARTIST')t.artist=v;else if(k==='ALBUM')t.album=v;
+    else if(k==='DATE'||k==='YEAR')t.year=v.slice(0,4);else if(k==='TRACKNUMBER')t.track=parseInt(v)||0;
+    else if(k==='ALBUMARTIST'&&!t.artist)t.artist=v;
+  }
+}
+async function parse(s){
+  var t={title:'',artist:'',album:'',year:'',track:0,pic:null,src:s},nm=s.name.replace(EXT,'');
+  try{
+    if(location.protocol==='file:')throw 0;
+    var h=await head(s,0,10);
+    if(h[0]===73&&h[1]===68&&h[2]===51)id3v2(await head(s,10,10+Math.min(sync(h.subarray(6,10)),8e6)),h[3],t);
+    else if(h[0]===79&&h[1]===103&&h[2]===103)vorbis(await head(s,0,131072),t);
+    else if(/\.mp3$/i.test(s.name)){
+      var e=await tail(s,128);
+      if(e[0]===84&&e[1]===65&&e[2]===71){var g=function(a,z){return clean(cp.decode(e.subarray(a,z)))};
+        t.title=g(3,33);t.artist=g(33,63);t.album=g(63,93);t.year=g(93,97)}
+    }
+  }catch(x){}
+  var m2=nm.match(/^(.+?)\s+[-–—]\s+(.+)$/);
+  if(m2&&/^\d{1,3}$/.test(m2[1])){if(!t.track)t.track=+m2[1];if(!t.title)t.title=m2[2].trim()}
+  else if(m2){if(!t.artist)t.artist=m2[1].trim();t.title=m2[2].trim()}
+  else{if(!t.title)t.title=nm;var m=nm.match(/^(\d{1,3})[\s._-]+(.+)/);if(m){if(!t.track)t.track=+m[1];if(t.title===nm)t.title=m[2]}}
+  t.artist=(t.artist||'GSBTZ').replace(/^GBSTZ$/i,'GSBTZ');
+  if(!t.album)t.album=s.path||'[Без альбома / синглы]';
+  t.key=keyOf(t.title);
+  return t;
+}
+
+/* --- автозагрузка из папки music/ --- */
+function fromPath(p){var a=p.split('/'),name=a.pop();
+  return{name:name,path:a.length?a[a.length-1]:'',url:'music/'+p.split('/').map(encodeURIComponent).join('/')}}
+async function walk(dir,rel,depth,out){
+  var r=await fetch(dir);if(!r.ok)throw 0;
+  var doc=new DOMParser().parseFromString(await r.text(),'text/html');
+  var as=[].map.call(doc.querySelectorAll('a[href]'),function(a){return a.getAttribute('href')});
+  for(var i=0;i<as.length;i++){
+    var h=as[i];if(/^(\?|#|\/|\.\.|[a-z]+:)/i.test(h))continue;
+    var d=decodeURIComponent(h);
+    if(/\/$/.test(h)){if(depth<3)await walk(dir+h,rel+d,depth+1,out)}
+    else if(EXT.test(d))out.push(rel+d);
+  }
+}
+async function auto(){
+  var list=null;
+  try{var r=await fetch('music.json');if(r.ok)list=await r.json()}catch(e){}
+  if(!list&&window.PLAYLIST&&PLAYLIST.length)list=PLAYLIST;
+  if(!list){try{list=[];await walk('music/','',0,list)}catch(e){list=null}}
+  if(!list||!list.length){
+    document.getElementById('stt').textContent='▼ НЕ НАШЁЛ МУЗЫКУ ▼';
+    document.getElementById('st').innerHTML=list?'Папка <b>music</b> пустая — кинь туда mp3/ogg/wav!':'';
+    document.getElementById('manual').style.display='block';return;
+  }
+  run(list.map(fromPath));
+}
+async function run(srcs){
+  var st=document.getElementById('st');tracks=[];
+  for(var i=0;i<srcs.length;i++){tracks.push(await parse(srcs[i]));st.textContent='Читаю теги... '+(i+1)+'/'+srcs.length}
+  st.textContent='';document.getElementById('stt').textContent='★ ДИСКОГРАФИЯ ★';render();
+}
+function fromFiles(fs){
+  var l=[].filter.call(fs,function(f){return EXT.test(f.name)});
+  run(l.map(function(f){var a=(f.webkitRelativePath||'').split('/');return{name:f.name,file:f,path:a.length>2?a[a.length-2]:''}}));
+}
+
+/* --- рендер и плеер --- */
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function keyOf(x){return x.toLowerCase().replace(/ё/g,'е').replace(/[^a-zа-я0-9]/g,'')}
+function dispAlbum(n){return n.replace(/^Альбом\s+/i,'')}
+function hash(x){var h=7;for(var i=0;i<x.length;i++)h=(h*31+x.charCodeAt(i))>>>0;return h}
+var CM={
+'13 миллиардов':['13 миллиардов чего? рублей? лет? тараканов? в любом случае мало','я тоже хочу 13 миллиардов, но мне хватит и 12'],
+'Проктолог':['проктолог — единственный врач, который смотрит на тебя с обратной стороны','слушал в очереди к врачу, очередь продвинулась сама'],
+'Редстоун':['где-то в мире плачет один творческий режим','пыль красная, камень красный, уши тоже красные'],
+'Рыба':['рыба, ты чего молчишь? ах да, ты рыба','после этого трека захотелось в магазин за подушкой-щукой'],
+'Гималаи':['поднялся на Гималаи, а там Wi-Fi ловит лучше чем дома','Эверест для слабаков, у нас Гималаи'],
+'Игорь Омлет':['омлет без яиц — это просто Игорь','Игорь, не пережарь себя'],
+'Обезльяна Человек':['автор, обезьяна пишется без «ль», но мы тебя любим','эволюция остановилась на третьей букве'],
+'Пися Попа':['классика жанра, культурное наследие нации','бабушка спросила что за группа, я сказал — джаз'],
+'30 лет':['в 30 лет жизнь только начинается, а колени уже закончились','мне ещё не 30, а спина уже в курсе'],
+'Subcute':['sub — это под, cute — это милота. значит, милота под диваном. проверил: там носок','милота ушла в подполье, держите оборону'],
+'Альцг... Че':['я забыл, что хотел написать в комментарии','Альцг... че? — вот и я думаю, че'],
+'Бабушка':['у бабушки всегда есть пирожки и скрытая угроза','бабушка сказала выключить, но я сделал погромче'],
+'Гостербайтрез 2026':['нас ждёт 2026-й, и он будет гостербайтерским','гостер... байтерез... язык сломал, зато трек качает'],
+'Завоз':['завоз был в 5 утра, а мы слушаем его в 5 вечера','завезли бас, завезли биты, не завезли только смысл'],
+'Ноги':['две ноги — хорошо, а в носках лучше','ноги: главный инструмент танцора и убегающего'],
+'Сон':['включил на ночь, проснулся в 2006','сон — это когда лежишь и никого не ругаешь'],
+'Happy Ivan':['Happy Ivan: счастлив, как админ, у которого упал сервер и никто не заметил','ivan is happy, we are happy, хомяк тоже happy'],
+'Игорь наш герой':['Игорь, возвращайся, омлет остывает','герой без плаща, зато с тапками'],
+'Никита Суворов (Не Хлызов)':['всё ещё не Хлызов, всё ещё Суворов, всё ещё непонятно','хорошо, что уточнили, а то бы перепутал'],
+'Растягиваем трусы до утра':['до утра? у нас резинка закончилась в полночь','лучший способ проверить эластичность и терпение соседей']
+};
+var GEN=['ничего не понятно, но качает','автор жжёт, админ спит, сервер горит','5 из 5, но это не точно','кто это слушает в 2006? а, это мы'];
+var NICKS=['xXx_Gamivan_xXx','Ваня_2007','mon4215','Анонимус','Нюша_Love','Кибер_Чмо','Мудрый_Сэнсей','Admin','Егор_Ноголом','KFC_Lover'];
+var CMK={};Object.keys(CM).forEach(function(k){CMK[keyOf(k)]=CM[k]});
+function showCm(){
+  [].forEach.call(document.querySelectorAll('.cm'),function(e){e.remove()});
+  var row=document.querySelector('.tr[data-i="'+cur+'"]');if(!row||!tracks[cur])return;
+  var t=tracks[cur],c=CMK[t.key]||GEN,h='<img class="cvl" src="'+(CVOK[cvName(t)]||CVPH)+'" alt=""><b>💬 Комментарии ('+c.length+')</b>';
+  c.forEach(function(x,n){var r=hash(t.key+n);h+='<div><b>'+NICKS[r%NICKS.length]+'</b> <i>'+(1+r%28)+'.'+(1+r%12)+'.2006 '+(10+r%13)+':'+('0'+r%60).slice(-2)+'</i><br>'+esc(x)+'</div>'});
+  var d=document.createElement('div');d.className='cm';d.innerHTML=h;row.insertAdjacentElement('afterend',d);
+  cvResolve(t,function(u){var im=d.querySelector('.cvl');if(im)im.src=u||CVPH});
+}
+function render(){
+  var only=document.getElementById('only').checked,hide=document.getElementById('dd').checked,out=document.getElementById('out'),g={};
+  tracks.forEach(function(t,i){t.i=i;if(only&&!/gsbtz/i.test(t.artist))return;(g[t.album]=g[t.album]||[]).push(t)});
+  var albs=Object.keys(g).map(function(k){
+    var a=g[k].sort(function(x,y){return x.track-y.track||x.title.localeCompare(y.title,'ru')});
+    return{name:k,year:a.map(function(x){return x.year}).filter(Boolean)[0]||'',tr:a,pic:a.map(function(x){return x.pic}).filter(Boolean)[0]};
+  }).sort(function(a,b){return(a.year||9999)-(b.year||9999)||(a.name<b.name?-1:a.name>b.name?1:0)});
+  var where={};
+  albs.forEach(function(a){a.tr.forEach(function(t){(where[t.key]=where[t.key]||[]).push(dispAlbum(a.name))})});
+  var uniq=Object.keys(where).length;
+  if(hide){var seen={};albs.forEach(function(a){a.tr=a.tr.filter(function(t){if(seen[t.key])return false;seen[t.key]=1;return true})});albs=albs.filter(function(a){return a.tr.length})}
+  if(!albs.length){out.innerHTML='<div class="box tc blink" style="color:#f00">ТУТ ПУСТО :(</div>';return}
+  var h='<div class="box"><div class="hdr">★ '+albs.length+' РЕЛИЗ(ОВ), '+albs.reduce(function(s,a){return s+a.tr.length},0)+' ТРЕКОВ, УНИКАЛЬНЫХ: '+uniq+' ★</div>';
+  albs.forEach(function(a,n){
+    var an=dispAlbum(a.name);
+    h+='<div class="alb">'+(a.pic?'<img class="cov" src="'+URL.createObjectURL(a.pic)+'" alt="">':'<img class="cov" src="img/logo.jpg" alt="">');
+    h+='<h2>'+(n+1)+'. '+esc(an)+(a.year?' <span class="blink" style="color:#0ff">['+esc(a.year)+']</span>':'')+(n===albs.length-1?' <span class="shake" style="color:#f00">NEW!</span>':'')+'</h2>';
+    a.tr.forEach(function(t){
+      var oth=where[t.key].filter(function(x){return x!==an});
+      h+='<a class="tr" data-i="'+t.i+'"><img class="cvs" data-i="'+t.i+'" style="display:none" alt="">'+(t.track?('0'+t.track).slice(-2)+'. ':'')+esc(t.title)+' <small>.'+t.src.name.split('.').pop().toLowerCase()+'</small>'+(/gsbtz/i.test(t.artist)?'':' <i style="color:#aaa">— '+esc(t.artist)+'</i>')+(oth.length?' <small class="dup">↺ ещё в: '+esc(oth.join(', '))+'</small>':'')+'</a>';
+    });
+    h+='<div style="clear:both"></div></div>';
+  });
+  out.innerHTML=h+'</div>';mark();showCm();cvFill();
+}
+function mark(){[].forEach.call(document.querySelectorAll('.tr'),function(e){e.classList.toggle('on',+e.dataset.i===cur)})}
+function play(i){
+  var t=tracks[i];if(!t)return;cur=i;
+  if(au.dataset.u){URL.revokeObjectURL(au.dataset.u);au.dataset.u=''}
+  if(t.src.file){au.dataset.u=URL.createObjectURL(t.src.file);au.src=au.dataset.u}else au.src=t.src.url;
+  au.play().catch(function(){});
+  var np=document.getElementById('np');np.className='';np.style.color='#006';np.textContent=t.artist+' — '+t.title;mark();showCm();cvNow(t);
+}
+document.getElementById('out').addEventListener('click',function(e){var a=e.target.closest('.tr');if(a)play(+a.dataset.i)});
+document.getElementById('fd').onchange=function(e){fromFiles(e.target.files)};
+document.getElementById('ff').onchange=function(e){fromFiles(e.target.files)};
+document.getElementById('only').onchange=document.getElementById('dd').onchange=function(){if(tracks.length)render()};
+function checkAns(){
+  var v=document.getElementById('ans').value.replace(/\s/g,'');if(!v)return;
+  if(v==='52'){scr.style.display='none';document.getElementById('sber').style.display='block';earnOnce('puzzle',E_PUZ,'правильный ответ')}
+  else{document.getElementById('sber').style.display='none';screamer()}
+}
+/* --- кастомный плеер --- */
+function fmt(t){if(!isFinite(t))return'0:00';var m=t/60|0,x=t%60|0;return m+':'+('0'+x).slice(-2)}
+function vis(){return[].map.call(document.querySelectorAll('.tr'),function(e){return+e.dataset.i})}
+var SHUF=false,SHH=[];
+function nav(d,stop){var v=vis();if(!v.length)return;
+  if(SHUF){
+    if(d<0&&SHH.length){var pi=SHH.pop();if(v.indexOf(pi)>-1){play(pi);return}}
+    var ck=cur>=0&&tracks[cur]?tracks[cur].key:null;
+    var pool=v.filter(function(i){return i!==cur&&tracks[i].key!==ck});
+    if(!pool.length)pool=v.filter(function(i){return i!==cur});if(!pool.length)pool=v;
+    var rc=SHH.slice(-Math.min(5,pool.length>>1)),p2=pool.filter(function(i){return rc.indexOf(i)<0});if(p2.length)pool=p2;
+    if(d>0&&cur>=0){SHH.push(cur);if(SHH.length>50)SHH.shift()}
+    play(pool[Math.random()*pool.length|0]);return}
+  var p=v.indexOf(cur),n;
+  if(p<0)n=d>0?0:v.length-1;else{n=p+d;if(n>=v.length||n<0){if(stop)return;n=(n+v.length)%v.length}}
+  play(v[n])}
+var bPlay=document.getElementById('bPlay'),seek=document.getElementById('seek'),tm=document.getElementById('tm');
+bPlay.onclick=function(){if(!au.src||cur<0){nav(1);return}if(au.paused)au.play().catch(function(){});else au.pause()};
+document.getElementById('bPrev').onclick=function(){if(au.currentTime>3)au.currentTime=0;else nav(-1)};
+document.getElementById('bNext').onclick=function(){nav(1)};
+au.addEventListener('play',function(){bPlay.textContent='⏸'});
+au.addEventListener('pause',function(){bPlay.textContent='▶'});
+au.addEventListener('ended',function(){nav(1,true)});
+au.volume=.8;document.getElementById('vol').oninput=function(){au.volume=this.value/100};
+seek.oninput=function(){if(isFinite(au.duration))au.currentTime=this.value/1000*au.duration};
+au.addEventListener('timeupdate',function(){var d=au.duration;if(isFinite(d)&&d)seek.value=au.currentTime/d*1000;tm.textContent=fmt(au.currentTime)+' / '+fmt(d);autoSl()});
+
+/* --- ползунки (почти все бесполезные) --- */
+var SL=[
+ {n:'Уровень смысла в песне',v:0,t:'fix',m:'Смысла не обнаружено. Попробуйте позже.'},
+ {n:'Уровень бреда',v:100,t:'fix',m:'Бред уже на максимуме. Больше нельзя, мы пробовали.'},
+ {n:'Уровень адекватности',v:42,t:'inv',g:'a'},
+ {n:'Уровень Игоря',v:58,t:'inv',g:'a'},
+ {n:'Громкость соседей',v:30,t:'run',m:'Соседи сами решают, насколько им громко.'},
+ {n:'Содержание рыбы',v:0,t:'auto',m:'Рыба наливается сама по ходу трека.'},
+ {n:'Градус пафоса',v:20,t:'free',f:function(v){return v<34?'скромно':v<67?'пафосно':'НЕВОЗМОЖНО'}},
+ {n:'Бас-буст',v:50,t:'free',f:function(v){return v+'% (не работает)'}},
+ {n:'Количество ног',v:2,t:'free',max:10,f:function(v){return v+(v===1?' нога':(v>1&&v<5?' ноги':' ног'))}},
+ {n:'Скорость завоза',v:100,t:'speed',min:50,max:150,f:function(v){return(v/100).toFixed(2)+'× (работает!)'}}
+];
+var slmsg=document.getElementById('slmsg');
+function autoSl(){SL.forEach(function(o){if(o.t==='auto'){var d=au.duration;o.inp.value=isFinite(d)&&d?au.currentTime/d*100:0;o.show()}})}
+(function(){var box=document.getElementById('sl');
+  SL.forEach(function(o){
+    var r=document.createElement('div');r.className='r';
+    var lab=document.createElement('label');lab.textContent=o.n;
+    var inp=document.createElement('input');inp.type='range';inp.min=o.min||0;inp.max=o.max||100;inp.value=o.v;
+    var val=document.createElement('span');val.className='v';
+    o.inp=inp;o.show=function(){val.textContent=o.f?o.f(+inp.value):inp.value+'%'};o.show();
+    inp.oninput=function(){
+      if(o.t==='fix'){inp.value=o.v;slmsg.textContent=o.m}
+      else if(o.t==='run'){inp.value=Math.random()*100|0;slmsg.textContent=o.m}
+      else if(o.t==='auto'){autoSl();slmsg.textContent=o.m}
+      else if(o.t==='inv'){var q=SL.filter(function(x){return x.g===o.g&&x!==o})[0];q.inp.value=100-inp.value;q.show()}
+      else if(o.t==='speed'){au.defaultPlaybackRate=au.playbackRate=inp.value/100}
+      o.show()};
+    r.appendChild(lab);r.appendChild(inp);r.appendChild(val);box.appendChild(r)})})();
+/* --- фейковый чат --- */
+var CN=NICKS.concat(['курдуплик','Инопланетянин','Рыба','Он_Лисий','Игорь_Омлет','Gamivan12','slava_prost','KFCLover','fnafmare','DedaStar','RKN','mon4215','Степан_Рыбный','Nikitka_nefor','']);
+var CT=['всем привет, я здесь первый раз и последний','кто съел рыбу?','админ, верни Игоря','слово не птичка!!!','качает!!!','у кого есть 13 миллиардов в долг?','проктолог вчера был огонь','курдуплик, ты где? я тебя не вижу','а почему часы за 1000 рублей не приходят','кто такой Гастер и почему он в яме','скиньте ICQ','мой бас-буст не работает','отдайте мне +42 000, я правильно ответил','ПЕРВЫЙ!!!','всем мир, всем фольга','это точно не реклама?','бред на 100%, смысл на 0, всё как обещали','у меня плеер плеер плеер','лол','ЗАВОЗ ПРИЕХАЛ','кто нажал на приз?? у меня экран кричит','сколько ног у этого трека?','мне нужен проктолог и пирожок','кибер чмо опять улетел','Адимн спит','пасхалко','centos>>>','Наушники говно','Я буду первый в паровозике','мне деньги вернут?','ты зачем такой агрессивный'];
+CN=CN.filter(Boolean);CT=CT.filter(Boolean);
+function rnd(a){return a[Math.random()*a.length|0]}
+function addMsg(n,t,force){
+  var c=document.getElementById('chat'),end=c.scrollHeight-c.scrollTop-c.clientHeight<30,d=new Date(),hm=('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2),e=document.createElement('div');
+  e.className='m';e.innerHTML='<i>['+hm+']</i> <b>'+esc(n)+'</b>: '+smile(esc(t));c.appendChild(e);
+  while(c.children.length>60)c.removeChild(c.firstChild);
+  if(force||end)c.scrollTop=c.scrollHeight}
+function sendChat(){
+  var cn=document.getElementById('cn'),cm=document.getElementById('cm');
+  var nv=cn.value.trim(),mv=cm.value.trim();
+  addMsg(nv||rnd(CN),mv||rnd(CT),true);
+  if(nv&&mv.length>=3)chatReward(mv);
+  cm.value=''}
+document.getElementById('cs').onclick=sendChat;
+setInterval(function(){if(!document.hidden)addMsg(rnd(CN),rnd(CT))},1500);
+document.getElementById('cm').onkeydown=function(e){if(e.key==='Enter')sendChat()};
+document.getElementById('cn').onkeydown=function(e){if(e.key==='Enter')document.getElementById('cm').focus()};
+addMsg('Admin','Добро пожаловать в чат! Пишите что хотите, всё равно никто не прочитает.');
+addMsg('Кибер_Чмо','слово не птичка');
+/* --- интернет 2000-х --- */
+(function(){ /* Flash-заставка */
+  var it=document.getElementById('intro'),p=0,pf=document.getElementById('pbf'),pt=document.getElementById('ip'),t;
+  function end(){it.style.display='none';clearInterval(t)}
+  t=setInterval(function(){p=Math.min(99,p+Math.random()*9);pf.style.width=p+'%';pt.textContent=p|0;if(p>=99){clearInterval(t);setTimeout(end,700)}},120);
+  document.getElementById('sk').onclick=end})();
+(function(){ /* информер */
+  var u=navigator.userAgent,os=/Windows/.test(u)?'Windows':/Android/.test(u)?'Android':/iPhone|iPad/.test(u)?'iOS':/Mac/.test(u)?'macOS':/Linux/.test(u)?'Linux':'неизвестная ОС';
+  var br=/Edg\//.test(u)?'Edge':/Firefox/.test(u)?'Firefox':/Chrome/.test(u)?'Chrome':/Safari/.test(u)?'Safari':'странный браузер';
+  var hs=['Рыбы: сегодня повезёт со щукой','Овен: завоз приедет вовремя','Телец: не слушай проктолога','Близнецы: Игорь вернётся с омлетом','Рак: ноги найдутся','Лев: бред сегодня на 100%'];
+  document.getElementById('inf').innerHTML='<b style="color:#ff0">Мы знаем о вас всё:</b><br>IP: 127.0.0.1 (нам хватит)<br>ОС: '+os+'<br>Браузер: '+br+'<br>Экран: '+screen.width+'×'+screen.height+'<br><b style="color:#ff0">Погода:</b> +42°, бред без осадков<br><b style="color:#ff0">Курс:</b> 1 курдуплик = 42 ₽<br><b style="color:#ff0">Гороскоп:</b> '+hs[hash(new Date().toDateString())%hs.length]})();
+var MOODS=['бредовое','рыбное','проктологическое','завозное','ноготочное','абсолютно никакое'];
+au.addEventListener('play',function(){setTimeout(function(){document.getElementById('ljm').textContent=document.getElementById('np').textContent;document.getElementById('ljmood').textContent=rnd(MOODS)},0)});
+(function(){ /* опрос */
+  var o=['Супер!!!','Отл!!!','Ничего не понял'],c=[1337,1337,42],v=false,el=document.getElementById('poll');
+  function draw(){var tot=c[0]+c[1]+c[2],h='';o.forEach(function(n,i){var pc=Math.round(c[i]/tot*100);
+    h+='<div style="text-align:left;margin:4px 0;color:#fff;font-size:12px"><a href="#" data-i="'+i+'" style="color:#ff0">'+(v?'':'○ ')+n+'</a>'+(v?' — '+c[i]+' ('+pc+'%)<div style="height:8px;background:#f0f;width:'+pc+'%"></div>':'')+'</div>'});
+    el.innerHTML=h+(v?'<div class="cap">Спасибо! Ваш голос учтён (нет)</div>':'')}
+  el.onclick=function(e){var a=e.target.closest('a');if(!a)return;e.preventDefault();if(v)return;v=true;c[+a.dataset.i]++;draw();earnDay('poll',20,'голосование')};draw()})();
+(function(){ /* олбанский */
+  var MAP={привет:'превед',автор:'аффтар',жжёт:'жжот',ещё:'исчо',что:'чо',чтобы:'штоп',очень:'ачинь',почему:'пачиму',спасибо:'спасеба',медведь:'медвед',хорошо:'харашо'};
+  function lt(w){return w.replace(/(ться|тся)$/,'ца').replace(/ого$/,'ава').replace(/о/g,'а').replace(/ё/g,'о').replace(/([жш])и/g,'$1ы').replace(/е$/,'и')}
+  var inp=document.getElementById('ol'),out=document.getElementById('olo');
+  inp.oninput=function(){var t=inp.value.replace(/[а-яё]+/gi,function(w){w=w.toLowerCase();return MAP[w]||lt(w)});out.textContent=t?t+' !!1':'превед медвед!'}})();
+(function(){ /* хит-парад */
+  var day=new Date().toDateString(),a=Object.keys(CM).map(function(k){return{k:k,h:hash(day+k)}}).sort(function(x,y){return x.h-y.h}).slice(0,10),h='';
+  a.forEach(function(o,i){h+='<div><b>'+(i+1)+'.</b>'+esc(o.k)+'<span>'+['▲','▼','='][hash(o.k+day+'x')%3]+' '+(1+hash(o.k)%42)+' нед.</span></div>'});
+  document.getElementById('hp').innerHTML=h})();
+(function(){ /* цитатник */
+  var QS=['<Анонимус> слушаю «Проктолог» второй час\n<Admin> и как?\n<Анонимус> очередь к врачу сократилась','<Кибер_Чмо> у меня слово не птичка\n<Мудрый_Сэнсей> шкибиди яичко\n<Кибер_Чмо> ...ну ладно','<Нюша_Love> а в какой папке Игорь Омлет?\n<Admin> в «Лучшем»\n<Нюша_Love> а Игорь наш герой?\n<Admin> в партнёрах\n<Нюша_Love> он что, ушёл от омлета?','<Вася_2006> качаю дискографию\n<Admin> там 64 мегабайта\n<Вася_2006> у меня модем, до пенсии скачаю','<KFC_Lover> курдуплик где?\n<Инопланетянин> в углу экрана\n<KFC_Lover> в каком?\n<Инопланетянин> во всех','<Рыба> меня тут съели\n<Admin> ты и была рыба','<Гость_8431> почему сайт мигает\n<Admin> это не баг, это дизайн 2006\n<Гость_8431> у меня глаза\n<Admin> у всех глаза','<mon4215> сколько ног у этого трека\n<Admin> две\n<mon4215> а у тебя\n<Admin> бас-буст не работает'],last=-1;
+  function show(){var i;do{i=Math.random()*QS.length|0}while(i===last&&QS.length>1);last=i;var h=hash(QS[i]);
+    document.getElementById('qh').textContent='Цитата #'+(1000+h%9000)+' | рейтинг: +'+(100+h%900);document.getElementById('qt').textContent=QS[i]}
+  document.getElementById('qn').onclick=show;show()})();
+[].forEach.call(document.querySelectorAll('.rg'),function(a){a.onclick=function(e){e.preventDefault();alert(rnd(['Сайт-сосед не найден (404)','Участник кольца уехал в отпуск','Следующий сайт сгорел вместе с сервером','Вы уже были на всех сайтах кольца (их один)']))}});
+(function(){ /* код Konami */
+  var KS=[38,38,40,40,37,39,37,39,66,65],kp=0;
+  document.addEventListener('keydown',function(e){if(e.target.tagName==='INPUT')return;kp=e.keyCode===KS[kp]?kp+1:(e.keyCode===KS[0]?1:0);
+    if(kp===KS.length){kp=0;var k=document.createElement('div');k.style.cssText='position:fixed;inset:0;z-index:1500;background:rgba(0,0,0,.85);color:#ff0;font:bold 9vw Impact,sans-serif;display:flex;align-items:center;justify-content:center;text-align:center;text-shadow:4px 4px #f00';
+      k.innerHTML='+30 ЖИЗНЕЙ!!!<br>ЧИТЕР';earnOnce('konami',E_KONAMI,'код Konami');k.onclick=function(){k.remove()};document.body.appendChild(k);setTimeout(function(){k.remove()},2400)}})})();
+/* --- гача-рулетка --- */
+var GL=[{n:'Игорь (Гидро)',f:'leg_igor'},{n:'Такси Максим (Гео)',f:'leg_taxi'},{n:'Гуль Скуф (Крио)',f:'leg_ghoul'},{n:'Неформал (Пиро)',f:'leg_neformal'},{n:'Дед (Электро)',f:'leg_ded'},{n:'Простофиля (Анемо)',f:'leg_prost'},{n:'Суворов (Астра)',f:'leg_suv'},{n:'Степан Рыбный (Гидро)',f:'leg_step'}];
+var GO=[{n:'Лопата',f:'o_shovel'},{n:'Ваня Дед',f:'o_vanya_ded'},{n:'Скуф',f:'o_skuf'},{n:'Адреналин (Белый)',f:'o_adrenaline'},{n:'Неформал',f:'o_neformal'},{n:'Гаминван',f:'o_gamivan'},{n:'Игорь',f:'o_igor'},{n:'Бутылка',f:'o_bottle'},{n:'Ноутбук',f:'o_book'},{n:'Хистерия 2',f:'o_hys'},{n:'Лещ',f:'o_les'},{n:'Слава',f:'o_slava'},{n:'Линуксойд',f:'o_linux'},{n:'Рыб',f:'o_ryb'}];
+GL.forEach(function(x){x.l=1});var GA=GL.concat(GO),GRATE=0.006,GPITY=90,GCOST=160,E_TRACK=320,E_PUZ=420,E_KONAMI=160,E_DUP=10,gDup=false,gBusy=false;
+var GS={pity:0,total:0,leg:0,hist:[],col:{},coins:1600,flags:{},daily:{last:'',streak:0},supplyAt:0,act:0,chatT:[],chatLast:''};
+try{var gsv=JSON.parse(localStorage.getItem('gsbtz_gacha')||'null');if(gsv){GS.pity=gsv.pity|0;GS.total=gsv.total|0;GS.leg=gsv.leg|0;GS.hist=gsv.hist||[];GS.col=gsv.col||{};GS.coins=typeof gsv.coins==='number'?gsv.coins:1600;GS.flags=gsv.flags||{};GS.daily=gsv.daily||{last:'',streak:0};GS.supplyAt=+gsv.supplyAt||0;GS.act=gsv.act|0;GS.chatT=gsv.chatT||[];GS.chatLast=gsv.chatLast||''}}catch(e){}
+function gSave(){try{localStorage.setItem('gsbtz_gacha',JSON.stringify(GS))}catch(e){}}
+function gPull(){var n=GS.pity+1,it;GS.total++;
+  if(n>=GPITY||Math.random()<GRATE){GS.pity=0;GS.leg++;it=rnd(GL)}else{GS.pity=n;it=rnd(GO)}
+  gDup=!!GS.col[it.f];GS.col[it.f]=(GS.col[it.f]||0)+1;GS.hist.push(GA.indexOf(it));if(GS.hist.length>20)GS.hist.shift();return it}
+function gImg(it,p){return'img/gacha/'+p+'_'+it.f+'.jpg'}
+function gStats(){gGal();gCoins();
+  document.getElementById('gpf').style.width=GS.pity/GPITY*100+'%';
+  document.getElementById('gst').textContent='Круток: '+GS.total+' · Легендарок: '+GS.leg+' · '+(GS.pity>=GPITY-1?'следующая крутка — ГАРАНТИРОВАННАЯ легендарка!':'до гарантии: '+(GPITY-GS.pity));
+  document.getElementById('gh').innerHTML=GS.hist.slice().reverse().slice(0,12).map(function(i){var it=GA[i];return'<img class="'+(it.l?'l':'')+'" title="'+it.n+'" src="'+gImg(it,'t')+'" alt="">'}).join('')}
+function gWin(title,inner){return'<div class="w98 rw"><div class="w98t"><span>'+title+'</span><span><i>x</i></span></div><div class="w98b rb2">'+inner+'</div></div>'}
+function gHead(it,txt){return it.l?'<div class="nm rb">★ ЛЕГЕНДАРКА!!! ★</div><div class="blink" style="color:#ff0;font-size:20px">ПОЗДРАВЛЯЕМ!!!</div>':'<div class="nm" style="color:#0ff">'+txt+'</div>'}
+function gGal(){
+  var got=0,h='';
+  GA.forEach(function(it,i){var c=GS.col[it.f]|0;if(c)got++;
+    h+='<div class="gg'+(it.l?' l':'')+(c?'':' lock')+'" data-i="'+i+'">'+(c?'<b class="gn">×'+c+'</b>':'')+'<img src="'+gImg(it,'t')+'" alt=""><div class="gname">'+(c?it.n:'???')+'</div></div>'});
+  document.getElementById('gg').innerHTML=h;document.getElementById('ggc').textContent=got+'/'+GA.length}
+document.getElementById('gg').onclick=function(e){
+  var c=e.target.closest('.gg');if(!c||c.classList.contains('lock'))return;
+  var it=GA[+c.dataset.i],r=document.getElementById('gr');r.className=it.l?'l':'';
+  r.innerHTML=gWin(it.l?'🏆 ЛЕГЕНДАРКА.exe':'🎁 Предмет.exe',gHead(it,'Предмет')+'<img class="big" src="'+gImg(it,'f')+'" alt=""><div class="nm" style="color:#ff0">'+it.n+'</div><div class="dupl">Выпало раз: '+GS.col[it.f]+'</div><div class="hint">клик, чтобы закрыть</div>');
+  r.style.display='flex'};
+/* --- тики рулетки: звук каждый раз, когда карточка пересекает центральную линию --- */
+var caseRAF=0,caseGen=0;
+function caseStop(){caseGen++;if(caseRAF){cancelAnimationFrame(caseRAF);caseRAF=0}}
+function caseStart(gv,gs,cw,dur){
+  caseStop();
+  var gen=caseGen,t0=performance.now();
+  function pos(){var a=gv.getBoundingClientRect(),b=gs.getBoundingClientRect();return Math.floor((a.left+a.width/2-b.left)/cw)}
+  var last=pos();
+  function step(){
+    if(gen!==caseGen)return;
+    var n=pos();if(n!==last){sfx('case_click');last=n}
+    if(performance.now()-t0<dur)caseRAF=requestAnimationFrame(step);else caseRAF=0;
+  }
+  caseRAF=requestAnimationFrame(step);
+}
+function gStrip(best){
+  var gv=document.getElementById('gv'),gs=document.getElementById('gs'),vw=gv.clientWidth,cw=vw<620?120:190,W=55,N=70,h='';
+  gv.style.setProperty('--cw',cw+'px');
+  for(var i=0;i<N;i++){var it=(best&&i===W)?best:(Math.random()<.08?rnd(GL):rnd(GO));
+    h+='<div class="gc'+(it.l?' l':'')+'"><img src="'+gImg(it,'t')+'" alt=""><span>'+it.n+'</span></div>'}
+  gs.innerHTML=h;gs.style.transition='none';gs.style.transform='translateX(0)';
+  if(best){void gs.offsetWidth;var tg=W*cw+cw/2+(Math.random()-.5)*cw*.7-vw/2;
+    gs.style.transition='transform 5.2s cubic-bezier(.12,.6,.1,1)';gs.style.transform='translateX(-'+tg+'px)';
+    caseStart(gv,gs,cw,5350)}
+  else caseStop()}
+function gBtn(off){document.getElementById('g1').disabled=off||GS.coins<GCOST;document.getElementById('g10').disabled=off||GS.coins<GCOST*10}
+function gMsg(t){document.getElementById('gmsg').textContent=t}
+function gCoins(){if(typeof lbUpdate==='function')lbUpdate();
+  var cf=String(GS.coins).replace(/\B(?=(\d{3})+(?!\d))/g,' ');document.getElementById('gc').textContent=cf;gCf=cf;gBadge();
+  document.getElementById('g1').textContent='Крутить ×1 · '+GCOST+' 🐱';document.getElementById('g10').textContent='Крутить ×10 · '+GCOST*10+' 🐱';
+  gBtn(gBusy);
+  if(!gBusy)gMsg(GS.coins<0?'Вы в долгу перед судом! Заработайте курдуплики, чтобы выйти из минуса 🐱':GS.coins<GCOST?'Не хватает курдуплик: найди курдуплика на сайте 🐱':GS.coins<GCOST*10?'Для ×10 нужно '+GCOST*10+' курдуплик':'')}
+function gAdd(n){n=Math.floor(+n);if(!(n>0))return;GS.coins=Math.min(1e9,GS.coins+n);gSave();gCoins()}
+
+function gSpin(n){
+  if(gBusy)return;var cost=GCOST*n;if(GS.coins<cost){gMsg('Не хватает курдуплик! Найди курдуплика на сайте 🐱');return}GS.coins-=cost;gBusy=true;gCoins();
+  var res=[],i,dups=0;for(i=0;i<n;i++){res.push(gPull());if(gDup)dups++}
+  var best=res.filter(function(x){return x.l})[0]||res[res.length-1];
+  gSave();gStrip(best);
+  setTimeout(function(){sfx(best.l?'drop_leg':'drop_o')},5200);
+  setTimeout(function(){
+    var r=document.getElementById('gr');r.className=best.l?'l':'';
+    r.innerHTML=gWin(best.l?'🏆 ЛЕГЕНДАРКА.exe':'🎁 Предмет.exe',gHead(best,'Вы получили предмет')+'<img class="big" src="'+gImg(best,'f')+'" alt=""><div class="nm" style="color:#ff0">'+best.n+'</div>'
+      +(res.length>1?'<div class="mini">'+res.map(function(x){return'<img class="'+(x.l?'l':'')+'" title="'+x.n+'" src="'+gImg(x,'t')+'" alt="">'}).join('')+'</div>':'')
+      +(dups?'<div class="dupl">Дубликаты: '+dups+' × '+E_DUP+' = +'+E_DUP*dups+' 🐱</div>':'')
+      +'<div class="hint">клик, чтобы закрыть</div>');
+    if(dups){GS.coins=Math.min(1e9,GS.coins+E_DUP*dups);gSave();toast('Дубликаты: +'+E_DUP*dups+' 🐱')}
+    r.style.display='flex';gBusy=false;gStats()},5500)}
+function gOpen(){document.getElementById('gw').style.display='flex';document.body.style.overflow='hidden';gStats();if(!gBusy)gStrip(null)}
+function gClose(){caseStop();document.getElementById('gw').style.display='none';document.body.style.overflow='';document.getElementById('gr').style.display='none'}
+document.getElementById('gOpen').onclick=document.getElementById('gOpen2').onclick=gOpen;
+document.getElementById('gClose').onclick=gClose;
+document.getElementById('g1').onclick=function(){gSpin(1)};document.getElementById('g10').onclick=function(){gSpin(10)};
+document.getElementById('gr').onclick=function(){this.style.display='none'};
+document.getElementById('grs').onclick=function(e){e.preventDefault();if(gBusy)return;GS={pity:0,total:0,leg:0,hist:[],col:{},coins:1600,flags:{},daily:{last:'',streak:0},supplyAt:0,act:0,chatT:[],chatLast:''};gSave();gStats()};
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.getElementById('gw').style.display==='flex'){var r=document.getElementById('gr');if(r.style.display==='flex')r.style.display='none';else if(!gBusy)gClose()}});
+/* --- заработок курдуплик: курдуплик в случайном месте сайта (1 из 90 — золотой) --- */
+(function(){
+  var kd=document.createElement('img'),kt,gold=false;
+  kd.id='kd';kd.src='img/kd.jpg';kd.alt='';kd.title='курдуплик';kd.style.display='none';document.body.appendChild(kd);
+  function spawn(){
+    if(!gold&&Math.random()<1/90)gold=true;
+    kd.className=gold?'gold':'';kd.title=gold?'ЗОЛОТОЙ курдуплик!':'курдуплик';
+    var d=document.documentElement,W=Math.max(d.clientWidth,320),H=Math.max(d.scrollHeight,innerHeight);
+    kd.style.left=Math.random()*(W-70)+'px';kd.style.top=Math.random()*(H-70)+'px';kd.style.display='block';
+    clearTimeout(kt);kt=setTimeout(spawn,45000)}
+  kd.onclick=function(){
+    sfx('meow');
+    var amt=gold?777:160,f=document.createElement('div');f.className='kp';f.textContent='+'+amt+' 🐱';f.style.left=kd.style.left;f.style.top=kd.style.top;document.body.appendChild(f);setTimeout(function(){f.remove()},950);
+    gAdd(amt);if(gold)toast('ЗОЛОТОЙ КУРДУПЛИК! +777 🐱');gold=false;kd.className='';
+    kd.style.display='none';clearTimeout(kt);kt=setTimeout(spawn,10000+Math.random()*15000)};
+  window.kdSpawn=spawn;setTimeout(spawn,8000);gCoins()})();
+/* --- способы заработка курдуплик --- */
+var tmo;
+function toast(t){var e=document.getElementById('toast');e.textContent=t;e.style.display='block';clearTimeout(tmo);tmo=setTimeout(function(){e.style.display='none'},2600)}
+function earnOnce(k,n,t){if(GS.flags[k]){toast('Награда за «'+t+'» уже получена'); return}GS.flags[k]=1;gAdd(n);toast('+'+n+' 🐱 за '+t)}
+/* полное прослушивание: считается только реальное время, перемотка и прыжки не засчитываются */
+var LS={l:0,m:0,w:0,d:0,paid:false};
+function lsReset(){LS.l=0;LS.m=au.currentTime||0;LS.w=Date.now();LS.d=0;LS.paid=false}
+function lsTick(){var now=Date.now(),dm=au.currentTime-LS.m,dw=(now-LS.w)/1000;
+  if(!au.paused&&!au.seeking&&dm>0&&dm<=dw*au.playbackRate*1.5+0.35)LS.l+=dm;
+  LS.m=au.currentTime;LS.w=now;if(isFinite(au.duration))LS.d=au.duration}
+function lsSync(){LS.m=au.currentTime;LS.w=Date.now()}
+au.addEventListener('loadstart',lsReset);
+au.addEventListener('play',lsSync);au.addEventListener('seeking',lsSync);au.addEventListener('seeked',lsSync);
+au.addEventListener('pause',function(){lsTick();lsSync()});
+au.addEventListener('timeupdate',lsTick);
+au.addEventListener('ended',function(){lsTick();
+  if(!LS.paid&&LS.d>=20&&LS.l>=LS.d*0.9){LS.paid=true;gAdd(E_TRACK);toast('+'+E_TRACK+' 🐱 за прослушанный трек')}});
+/* --- ещё способы заработка --- */
+var gCf;
+function gBadge(){var b=document.getElementById('gbal'),neg=GS.coins<0;b.textContent='🐱 '+(gCf||'0')+(bonusReady()?' 🎁':'');b.style.color=neg?'#c00':'';document.getElementById('gc').style.color=neg?'#ff6b6b':''}
+function dk(off){var d=new Date();d.setDate(d.getDate()+off);return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate()}
+function earnDay(k,n,t){var today=dk(0);if(GS.flags[k]===today){toast('Сегодня награда за «'+t+'» уже получена');return}GS.flags[k]=today;gAdd(n);toast('+'+n+' 🐱 за '+t)}
+/* ежедневный бонус: 100, 150, 200 ... потолок 400, серия сбрасывается при пропуске дня */
+function dailyNext(){var D=GS.daily;if(D.last===dk(0))return null;var st=D.last===dk(-1)?D.streak+1:1;return{s:st,r:Math.min(400,100+(st-1)*50)}}
+function gDailyClaim(){var n=dailyNext();if(!n)return;GS.daily={last:dk(0),streak:n.s};gAdd(n.r);toast('+'+n.r+' 🐱 ежедневный бонус (серия '+n.s+' дн.)');gBonus()}
+/* завоз раз в час +240 */
+function supplyLeft(){return Math.max(0,Math.min(3600000,GS.supplyAt+3600000-Date.now()))}
+function gSupplyClaim(){if(supplyLeft()>0)return;GS.supplyAt=Date.now();gAdd(240);toast('+240 🐱 завоз приехал');gBonus()}
+function bonusReady(){return !!dailyNext()||supplyLeft()===0}
+function mmss(ms){var x=Math.ceil(ms/1000),m=x/60|0;return m+':'+('0'+x%60).slice(-2)}
+function gBonus(){
+  var n=dailyNext(),b=document.getElementById('gDaily');
+  b.textContent=n?'🎁 Ежедневный бонус +'+n.r+' (серия '+n.s+')':'🎁 Бонус получен · серия '+GS.daily.streak+' дн.';b.disabled=!n;
+  var l=supplyLeft(),sb=document.getElementById('gSupply');
+  sb.textContent=l?'🚚 Завоз через '+mmss(l):'🚚 Завоз приехал! +240';sb.disabled=!!l;
+  document.getElementById('gAct').textContent='⏱ +40 за 10 минут на сайте: ещё '+mmss((600-GS.act)*1000);
+  gBadge()}
+document.getElementById('gDaily').onclick=gDailyClaim;document.getElementById('gSupply').onclick=gSupplyClaim;
+/* время на сайте: +40 за каждые 10 минут активной вкладки (мышь/клавиши/скролл или играет музыка) */
+var actLast=Date.now();
+['mousemove','keydown','click','scroll','touchstart'].forEach(function(n){document.addEventListener(n,function(){actLast=Date.now()},{passive:true})});
+setInterval(function(){
+  if(!document.hidden&&(Date.now()-actLast<=60000||!au.paused)){GS.act=(GS.act||0)+1;
+    if(GS.act>=600){GS.act-=600;gAdd(10);toast('+40 🐱 за 10 минут на сайте')}else if(GS.act%30===0)gSave()}
+  gBonus()},1000);
+/* чат: +10 за своё сообщение (оба поля заполнены), не больше 5 в час, одну и ту же фразу подряд не считаем */
+function chatReward(t){var now=Date.now();GS.chatT=(GS.chatT||[]).filter(function(x){return now-x<3600000});
+  if(t===GS.chatLast)return;
+  if(GS.chatT.length>=5){toast('Лимит наград за чат: 5 в час');return}
+  GS.chatT.push(now);GS.chatLast=t;gAdd(10);toast('+10 🐱 за сообщение в чате')}
+/* ссылка на YouTube: +100 один раз */
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="youtube.com/@GSBTZ"]');if(a)earnOnce('yt',100,'переход на YouTube')});
+/* промокоды */
+var PROMO=window.PROMO||{}; /* сами коды и суммы — в promocodes.js */
+function gPromo(){var i=document.getElementById('gpr'),c=i.value.trim().toUpperCase();i.value='';if(!c)return;
+  if(!Object.prototype.hasOwnProperty.call(PROMO,c)){toast('Неверный промокод');return}
+  if(GS.flags['promo_'+c]){toast('Этот промокод уже использован');return}
+  var am=PROMO[c];GS.flags['promo_'+c]=1;GS.coins=Math.max(-1e9,Math.min(1e9,GS.coins+am));gSave();gCoins();toast('Промокод принят: '+(am<0?'−':'+')+Math.abs(am)+' 🐱')}
+document.getElementById('gpa').onclick=gPromo;
+document.getElementById('gpr').onkeydown=function(e){if(e.key==='Enter')gPromo()};
+gBonus();
+/* --- случайный «суд»: штраф в стиле Wana Decrypt0r --- */
+var FL=[1337,404,42,777,666,42,2006,3310,9000,4242];
+var FV=['слишком долгое разглядывание курдуплика','недостаточный уровень смысла в песне','перемотку трека с целью схитрить','незаконное хранение рыбы','прослушивание «Пися Попа» в общественном месте','неуплату налога на завоз','нарушение режима тишины во время завоза','кормление Гастера без разрешения Гастера','чрезмерно уверенное нажатие на курдуплика','передвижение по сайту без бас-буста','использование слов «не птичка» не по назначению','отсутствие ног у трека'];
+var FA=[100,150,200,250,300,300,300,350,400,500];
+var fwTimer;
+function fpad(n){return(n<10?'0':'')+n}
+function fdate(t){var d=new Date(t);return fpad(d.getDate())+'.'+fpad(d.getMonth()+1)+'.'+d.getFullYear()+' '+fpad(d.getHours())+':'+fpad(d.getMinutes())+':'+fpad(d.getSeconds())}
+function fcd(ms){var x=Math.max(0,Math.floor(ms/1000));return fpad(x/86400|0)+':'+fpad(x%86400/3600|0)+':'+fpad(x%3600/60|0)+':'+fpad(x%60)}
+function closeFine(){var w=document.getElementById('fw');if(w)w.remove();clearInterval(fwTimer)}
+function fineBlocked(){
+  if(document.hidden||document.getElementById('fw')||document.getElementById('ss'))return true;
+  return ['gw','info','scr','intro','pop','sber'].some(function(id){var e=document.getElementById(id);return e&&getComputedStyle(e).display!=='none'})}
+function fineNow(){
+  if(document.getElementById('fw'))return;
+  var law=rnd(FL),vi=rnd(FV),fine=rnd(FA),now=Date.now();
+  var acc='КУРД-'+[0,1,2].map(function(){return Math.random().toString(36).slice(2,6).toUpperCase()}).join('-');
+  var t1=now+3*86400000-Math.floor(Math.random()*40000)-1000,t2=now+7*86400000-Math.floor(Math.random()*40000)-1000;
+  var w=document.createElement('div');w.id='fw';
+  w.innerHTML='<div class="fwin"><div class="fwt">Суворовский суд 2.0</div>'
+   +'<div class="fwh"><h1>Упс, вы нарушили закон №'+law+' У.К. Суворовской Республики!</h1><select><option>Русский</option><option>Олбанский</option><option>Суворовский</option></select></div>'
+   +'<div class="fwb"><div class="fwl"><div class="lk"><i class="sh"></i><i class="bd"></i><i class="kh"></i><i class="ks"></i></div>'
+   +'<div class="tp2"><div class="lb">Штраф будет увеличен</div><div class="dt">'+fdate(t1)+'</div><div class="tl">Осталось времени</div><div class="cd" id="fc1">'+fcd(t1-now)+'</div><div class="bar"></div></div>'
+   +'<div class="tp2"><div class="lb">Вы будете посажены в тюрьму</div><div class="dt">'+fdate(t2)+'</div><div class="tl">Осталось времени</div><div class="cd" id="fc2">'+fcd(t2-now)+'</div><div class="bar"></div></div>'
+   +'<div class="fwl"><a data-m="Суворовский суд основан в 2006 году. Судья — рыба.">О суде</a><a data-m="Курдуплики принимаются только в живом виде. Шутка, просто нажмите «Заплатить».">Как заплатить курдупликами?</a><a data-m="Судья сейчас занят. Он кормит Гастера.">Связаться с судьёй</a></div></div>'
+   +'<div class="fwx"><h3>Что случилось?</h3><p><b>Вы нарушили закон номер '+law+' У.К. Суворовской Республики:</b> за '+vi+'.</p><p>Суд не интересует, было ли это случайно. Оправдать вас может только штраф.</p>'
+   +'<h3>Можно ли избежать тюрьмы?</h3><p>Конечно. Мы гарантируем, что вы выйдете на свободу быстро и легко. Но времени у вас немного.</p><p>Чтобы не попасть в тюрьму, заплатите штраф в размере <b>'+fine+' курдупликов</b>. Если на вашем счету их нет, ничего страшного: счёт просто уйдёт в минус. Суд верит в вас.</p><p>Если вы не заплатите в течение 7 дней, штраф удвоится. Через 30 дней вас заберёт Гастер (в яму на 6 футов).</p>'
+   +'<h3>Как заплатить?</h3><p>Платёж принимается только в курдупликах. Нажмите «Заплатить штраф», и судья забудет про вас. Проверка платежа проходит по воскресеньям с 9:00 до 11:00 по суворовскому времени.</p></div></div>'
+   +'<div class="fws"><div class="bdg">🐱<br>КУРДУПЛИКИ<br>ПРИНИМАЮТСЯ</div><div class="ad"><b>Отправьте штраф в '+fine+' курдупликов на этот счёт:</b><div class="acc"><span>'+acc+'</span><button id="fcp">Копировать</button></div></div></div>'
+   +'<div class="fwbt"><button id="fck">Проверить оплату</button><button id="fpy">Заплатить штраф</button></div></div>';
+  document.body.appendChild(w);
+  sfx('virus_screen');
+  clearInterval(fwTimer);fwTimer=setInterval(function(){var n=Date.now(),a=document.getElementById('fc1'),b=document.getElementById('fc2');if(!a){clearInterval(fwTimer);return}a.textContent=fcd(t1-n);b.textContent=fcd(t2-n)},1000);
+  [].forEach.call(w.querySelectorAll('.fwl a'),function(a){a.onclick=function(){toast(a.dataset.m)}});
+  w.querySelector('select').onchange=function(){toast('Язык не поддерживается: здесь всё по-суворовски')};
+  document.getElementById('fcp').onclick=function(){try{navigator.clipboard.writeText(acc)}catch(e){}toast('Счёт скопирован (платить всё равно нужно кнопкой)')};
+  document.getElementById('fck').onclick=function(){toast('Платёж не найден. Штраф всё ещё не оплачен, судья расстроен.')};
+  document.getElementById('fpy').onclick=function(){GS.coins-=fine;gSave();gCoins();closeFine();toast('−'+fine+' 🐱 штраф оплачен'+(GS.coins<0?' · вы в минусе: '+GS.coins:''))}}
+function fineLoop(delay){setTimeout(function(){if(fineBlocked()){fineLoop(30000)}else{fineNow();fineLoop(180000+Math.random()*420000)}},delay)}
+fineLoop(120000+Math.random()*180000);
+/* --- обложки треков: covers/<имя файла без расширения>.jpg|png|jpeg|webp --- */
+var CEXT=['jpg','png','jpeg','webp'],CVOK={},CVNO={};
+var CVPH='data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120"><rect width="120" height="120" fill="#000080"/><rect x="5" y="5" width="110" height="110" fill="none" stroke="#c0c0c0" stroke-width="4"/><text x="60" y="80" font-size="58" text-anchor="middle" fill="#ffff00">♪</text></svg>');
+function cvName(t){return t.src.name.replace(EXT,'')}
+function cvResolve(t,cb){
+  var n=cvName(t);if(CVOK[n]){cb(CVOK[n]);return}if(CVNO[n]){cb(null);return}
+  var ns=[n];tracks.forEach(function(x){if(x.key===t.key){var m=cvName(x);if(ns.indexOf(m)<0)ns.push(m)}});  /* та же песня под другим именем файла */
+  var list=[];ns.forEach(function(m){CEXT.forEach(function(e){list.push('covers/'+encodeURIComponent(m)+'.'+e)})});
+  var i=0;(function next(){
+    if(i>=list.length){CVNO[n]=1;cb(null);return}
+    var u=list[i++],im=new Image();
+    im.onload=function(){CVOK[n]=u;cb(u)};im.onerror=next;im.src=u})()}
+function cvFill(){[].forEach.call(document.querySelectorAll('img.cvs'),function(im){var t=tracks[+im.dataset.i];if(!t)return;
+  cvResolve(t,function(u){if(u){im.src=u;im.style.display='inline-block'}})})}
+function cvNow(t){cvResolve(t,function(u){document.getElementById('npc').src=u||CVPH})}
+document.getElementById('npc').src=CVPH;
+/* --- случайный порядок --- */
+(function(){
+  var b=document.getElementById('bShuf');
+  try{SHUF=localStorage.getItem('gsbtz_shuf')==='1'}catch(e){}
+  b.classList.toggle('on',SHUF);
+  b.onclick=function(){SHUF=!SHUF;SHH=[];b.classList.toggle('on',SHUF);try{localStorage.setItem('gsbtz_shuf',SHUF?'1':'0')}catch(e){}toast(SHUF?'🔀 Случайный порядок включён':'Случайный порядок выключен')}})();
+/* --- ещё приколы 2000-х --- */
+function smile(h){return h.replace(/&lt;3/g,'❤️').replace(/:-?\)/g,'🙂').replace(/:-?D/g,'😄').replace(/:-?\(/g,'🙁').replace(/;-?\)/g,'😉').replace(/xD/gi,'😆').replace(/:-?P/gi,'😛').replace(/o_O/g,'😳').replace(/\^_\^/g,'😊')}
+function dlg(title,body,btns){
+  var o=document.createElement('div');o.className='dlgo';
+  o.innerHTML='<div class="w98 dlg"><div class="w98t"><span>'+title+'</span><span><i class="dx">x</i></span></div><div class="dlgb">'+body+'</div><div class="dlgbt"></div></div>';
+  var bt=o.querySelector('.dlgbt');
+  (btns||[{t:'OK'}]).forEach(function(b){var e=document.createElement('button');e.className='gb';e.style.cssText='font-size:14px;padding:5px 18px';e.textContent=b.t;e.onclick=function(){if(!b.f||b.f(o)!==false)o.remove()};bt.appendChild(e)});
+  o.querySelector('.dx').onclick=function(){o.remove()};
+  document.body.appendChild(o);return o}
+/* плашка Internet Explorer + «установка» ActiveX */
+(function(){
+  var bar=document.getElementById('iebar');
+  function install(){
+    var o=dlg('Установка GSBTZ Player 2.0','<div id="axt">Копирование файлов... 0%</div><div class="gp" style="width:100%;margin-top:6px"><i id="axf"></i></div>',[{t:'Отмена'}]),p=0,k=setInterval(function(){
+      var f=document.getElementById('axf');if(!f){clearInterval(k);return}
+      p=Math.min(100,p+Math.random()*9);f.style.width=p+'%';document.getElementById('axt').textContent='Копирование файлов... '+(p|0)+'%';
+      if(p>=100){clearInterval(k);document.getElementById('axt').innerHTML='<b>Установка завершена.</b><br>Перезагрузите компьютер. Или не надо, ничего не изменилось.';o.querySelector('.dlgbt button').textContent='OK'}},200)}
+  bar.onclick=function(){dlg('Internet Explorer: предупреждение системы безопасности','<b>Установить элемент ActiveX «GSBTZ Player 2.0»?</b><br><br>Издатель: <i>Рыба Inc. (не проверен)</i><br>Этот элемент может причинить вред вашему компьютеру. Или улучшить его. Мы сами не знаем.',[{t:'Установить',f:function(){install()}},{t:'Не устанавливать'}])};
+  document.getElementById('iex').onclick=function(e){e.stopPropagation();bar.style.display='none'}})();
+/* файлообменник: ждать 30 секунд, капча, «ошибка» */
+(function(){
+  var ERR=['Файл удалён по требованию правообладателя (правообладатель: Рыба).','Превышен лимит скачиваний для вашего IP. Попробуйте через 24 часа или купите Premium (шутка, у нас всё бесплатно).','Ошибка 404: файл унесён Гастером в яму.','Сервер перегружен: на нём одновременно сидят 42 человека.'];
+  function rc(){return''+(1000+Math.random()*9000|0)}
+  document.getElementById('bDl').onclick=function(){
+    var left=30,code=rc(),tk,
+    o=dlg('Letitbit.net: скачивание файла','<b>GSBTZ_Discography_FULL.rar</b> (666 МБ)<br>Бесплатное скачивание: подождите <b id="dlt" style="font-size:22px;color:#c00">30</b> сек.<br><br>Введите код с картинки:<br><span class="cap2" id="dlc">'+code+'</span> <input id="dli" maxlength="4" style="width:64px;font:bold 16px Courier New"><div id="dlm" style="min-height:18px;color:#c00;margin-top:4px"></div><div class="gp" id="dlp" style="width:100%;display:none"><i id="dlf"></i></div>',[{t:'Скачать',f:function(){
+      if(document.getElementById('dli').value.trim()!==code){document.getElementById('dlm').textContent='Неверный код. Попробуйте ещё раз.';code=rc();document.getElementById('dlc').textContent=code;document.getElementById('dli').value='';return false}
+      bt[0].disabled=true;document.getElementById('dlp').style.display='block';var p=0,t2=setInterval(function(){var f=document.getElementById('dlf');if(!f){clearInterval(t2);return}p+=Math.random()*12;f.style.width=Math.min(100,p)+'%';
+        if(p>=100){clearInterval(t2);o.remove();dlg('Ошибка загрузки',rnd(ERR),[{t:'OK'}])}},250);return false}},{t:'Отмена',f:function(){clearInterval(tk)}}]),
+    bt=o.querySelectorAll('.dlgbt button');bt[0].disabled=true;
+    tk=setInterval(function(){var e=document.getElementById('dlt');if(!e){clearInterval(tk);return}left--;e.textContent=Math.max(0,left);if(left<=0){clearInterval(tk);bt[0].disabled=false}},1000)}})();
+/* «антивирус» */
+(function(){
+  var T=['Trojan.Рыба.A','Worm.Игорь.Омлет','Backdoor.Гастер','Adware.КурдупликПлюс','Virus.Проктолог','Rootkit.СловоНеПтичка','Spyware.Шкибиди','Trojan.Завоз.Dropper'],
+  P=['C:\\Windows\\System32\\','C:\\Program Files\\Winamp\\','C:\\Documents and Settings\\Admin\\','D:\\Музыка\\GSBTZ\\','C:\\Windows\\Temp\\'],
+  F=['kurduplik.dll','ryba.exe','omlet.sys','gaster.vxd','proktolog.scr','zavoz.ocx','slovo.bat','shkibidi.com'];
+  document.getElementById('bAv').onclick=function(){
+    var found=0,i=0,N=40,tk,o=dlg('Антивирус «Доктор Рыба 6.0»: сканирование','<div id="avl" style="height:110px;overflow:auto;background:#fff;border:2px inset #888;font:11px Courier New;padding:3px"></div><div class="gp" style="width:100%;margin-top:6px"><i id="avf"></i></div><div id="avs" style="margin-top:4px">Сканирование... 0%</div>',[{t:'Отмена',f:function(){clearInterval(tk)}}]);
+    tk=setInterval(function(){
+      var l=document.getElementById('avl');if(!l){clearInterval(tk);return}
+      i++;var line=rnd(P)+rnd(F);if(Math.random()<.45){found++;line+='  <b style="color:#c00">: '+rnd(T)+'</b>'}
+      l.insertAdjacentHTML('beforeend','<div>'+line+'</div>');l.scrollTop=l.scrollHeight;
+      document.getElementById('avf').style.width=i*100/N+'%';document.getElementById('avs').textContent='Сканирование... '+(i*100/N|0)+'% · найдено угроз: '+found;
+      if(i>=N){clearInterval(tk);o.remove();dlg('Антивирус «Доктор Рыба 6.0»','<b style="color:#c00">Найдено угроз: '+found+'</b><br>Ваш компьютер в опасности (нет). Рекомендуется удалить всё.',[{t:'Удалить всё',f:function(){toast('Угрозы «удалены». Шутка, мы ничего не трогали.')}},{t:'Игнорировать',f:function(){toast('Ну и ладно. Живите с этим.')}}])}},150)}})();
+/* ICQ */
+(function(){
+  var C=[['xXx_Gamivan_xXx','🌸','в сети'],['Кибер_Чмо','⛔','не беспокоить'],['Admin','🌙','отошёл'],['Нюша_Love','🌸','в сети'],['Мудрый_Сэнсей','🌸','в сети'],['курдуплик','🌸','в сети'],['Рыба','⚫','не в сети']],
+  M=['привет, ты тут?','скинь ссылку на дискографию','слово не птичка','а ты уже слушал «Проктолог»?','ку','у меня модем отвалился','кто там летает по экрану?','ТЫ ВИДЕЛ ЗОЛОТОГО КУРДУПЛИКА??'],el=document.getElementById('icq');
+  el.innerHTML=C.map(function(c,i){return'<div class="ic" data-i="'+i+'">'+c[1]+' '+esc(c[0])+'</div>'}).join('');
+  el.onclick=function(e){var r=e.target.closest('.ic');if(!r)return;var c=C[+r.dataset.i];
+    if(c[2]==='не в сети'){toast('Рыба не в сети. Рыба в воде.');return}
+    dlg('ICQ: сообщение от '+esc(c[0]),'<b>'+esc(c[0])+'</b> ('+c[2]+'):<br>'+esc(rnd(M)),[{t:'Ответить',f:function(){toast('Сообщение отправлено... в никуда')}},{t:'Закрыть'}])};
+  (function loop(){setTimeout(function(){if(!fineBlocked()){var c=C[Math.random()*5|0];toast('💬 ICQ: '+c[0]+' пишет: '+rnd(M))}loop()},360000+Math.random()*480000)})()})();
+/* скринсейвер после 90 секунд простоя */
+(function(){
+  var ss,raf,x=40,y=40,vx=2.4,vy=1.8,hue=0,ssAt=0;
+  function start(){
+    if(ss)return;ssAt=Date.now();ss=document.createElement('div');ss.id='ss';ss.innerHTML='<span id="ssl">GSBTZ</span><div id="ssh">любая клавиша — вернуться в Windows</div>';document.body.appendChild(ss);
+    var l=document.getElementById('ssl');
+    (function mv(){if(!ss)return;var W=innerWidth-l.offsetWidth,H=innerHeight-l.offsetHeight,hit=false;x+=vx;y+=vy;
+      if(x<0||x>W){vx=-vx;hit=true}if(y<0||y>H){vy=-vy;hit=true}
+      if(hit){hue=(hue+67)%360;l.style.color='hsl('+hue+',100%,55%)'}l.style.left=x+'px';l.style.top=y+'px';raf=requestAnimationFrame(mv)})()}
+  function stop(){if(!ss)return;cancelAnimationFrame(raf);ss.remove();ss=null}
+  window.ssStop=stop;
+  ['mousemove','keydown','mousedown','touchstart','wheel'].forEach(function(n){document.addEventListener(n,function(){if(ss&&Date.now()-ssAt>600)stop()})});
+  setInterval(function(){if(!ss&&Date.now()-actLast>90000&&!fineBlocked())start()},5000)})();
+/* синий экран: 5 кликов по счётчику посетителей */
+(function(){
+  var c=document.getElementById('cnt'),n=0;c.style.cursor='pointer';
+  function bsod(){
+    var b=document.createElement('div');b.id='bsod';
+    b.innerHTML='<pre style="margin:0;white-space:pre-wrap;font:inherit">A problem has been detected and Windows has been shut down to prevent damage to your computer.\n\nKURDUPLIK_NOT_FOUND_IN_NONPAGED_AREA\n\nIf this is the first time you\'ve seen this Stop error screen, restart your computer. If this screen appears again, follow these steps:\n\nCheck to make sure any new hardware or software is properly installed. If this is a new installation, ask your hardware or software manufacturer for any Windows updates you might need.\n\nIf problems continue, disable or remove any newly installed hardware or software. Disable BIOS memory options such as caching or shadowing.\n\nTechnical information:\n\n*** STOP: 0x00000042 (0xGSBTZ000, 0x00001337, 0xDEADBEEF, 0x00000000)\n\n***  gsbtz.sys - Address F7A4C1D3 base at F7A00000, DateStamp 4558a8f2\n\nНажмите любую клавишу или кликните, чтобы сделать вид, что ничего не было.</pre>';
+    b.onclick=function(){b.remove()};document.body.appendChild(b)}
+  c.onclick=function(){n++;if(n>=5){n=0;bsod()}};
+  document.addEventListener('keydown',function(){var b=document.getElementById('bsod');if(b)b.remove()})})();
+/* рейтинг богачей: ты в списке */
+function lbUpdate(){
+  var el=document.getElementById('lb');if(!el||typeof GS==='undefined')return;
+  var LB=[['Admin',9999999],['Кибер_Чмо',42000],['Мудрый_Сэнсей',13370],['xXx_Gamivan_xXx',4200],['Нюша_Love',777],['Рыба',160],['Гастер',0]];
+  var rows=LB.concat([['Вы',GS.coins,1]]).sort(function(a,b){return b[1]-a[1]});
+  el.innerHTML=rows.map(function(r,i){return'<div'+(r[2]?' class="me"':'')+'><b>'+(i+1)+'.</b>'+esc(r[0])+(r[2]?' ← ты':'')+'<span>'+String(r[1]).replace(/\B(?=(\d{3})+(?!\d))/g,' ')+' 🐱'+(r[1]<0?' (должник)':'')+'</span></div>'}).join('')}
+lbUpdate();
+/* тест «кто ты из GSBTZ» (результат один и тот же в течение дня) */
+(function(){
+  var P=['Игорь Омлет','Рыба','Курдуплик','Гастер','Кибер-чмо','Проктолог','Бабушка','Шкибиди яичко'],D=['нуждается в завозе','обожает ноги','боится проктолога','слово не птичка','ходит в носках по гайке','не понимает, где смысл'];
+  function go(){
+    var nm=document.getElementById('tqn').value.trim()||'Аноним',h=hash(nm.toLowerCase()+dk(0)),idx=[],k=h;
+    while(idx.length<3){var j=k%P.length;k=Math.floor(k/7)+13;if(idx.indexOf(j)<0)idx.push(j)}
+    var a=40+h%45,b=Math.floor((100-a)*(40+(h>>5)%40)/100),c=100-a-b,v=[a,b,c];
+    document.getElementById('tqo').innerHTML='<b style="color:#ff0">'+esc(nm)+'</b>, ты:<br>'+idx.map(function(i,n){return esc(P[i])+' — '+v[n]+'%<div style="height:7px;background:#f0f;width:'+v[n]+'%"></div>'}).join('')+'<br>Диагноз: <b>'+D[h%D.length]+'</b>'}
+  document.getElementById('tqb').onclick=go;document.getElementById('tqn').onkeydown=function(e){if(e.key==='Enter')go()}})();
+/* версия для слабовидящих */
+document.getElementById('lvLink').onclick=function(e){e.preventDefault();var on=document.body.classList.toggle('lv');this.textContent=on?'👓 Обычная версия':'👓 Версия для слабовидящих'};
+auto();
+</script>
+<script>document.addEventListener('keydown',function(e){if(e.key==='Escape')document.getElementById('info').style.display='none'})</script>
+</body>
+</html>
