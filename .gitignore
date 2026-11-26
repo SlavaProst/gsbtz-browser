@@ -18,6 +18,7 @@ __pycache__/
 
 # Профили тестовых запусков
 /gsbtz-browser-dev/
+/gsbtz-browser-headless*/
 /.config/gsbtz-browser/
 
 # Патчи живут в ОТДЕЛЬНОМ git-репозитории.
