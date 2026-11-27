@@ -7,6 +7,9 @@
 /depot_tools/
 /out/
 
+# Личный гайд по внесению изменений (не для коммита)
+/legsbreaker-change-guide.md
+
 # Логи и временные файлы сборки
 *.log
 *.pid
