@@ -59,7 +59,13 @@ echo "==> Иконки"
 ICONS="$SRC/chrome/app/theme/chromium/linux"
 cp "$ICONS/product_logo_16.png"  "$WORK/usr/share/icons/hicolor/16x16/apps/legsbreaker.png" 2>/dev/null || \
   cp "$ICONS/product_logo_24.png" "$WORK/usr/share/icons/hicolor/16x16/apps/legsbreaker.png"
-cp "$ICONS/product_logo_32.png"  "$WORK/usr/share/icons/hicolor/32x32/apps/legsbreaker.png" 2>/dev/null || true
+if [ -f "$ICONS/product_logo_32.png" ]; then
+  cp "$ICONS/product_logo_32.png" "$WORK/usr/share/icons/hicolor/32x32/apps/legsbreaker.png"
+elif command -v convert >/dev/null 2>&1; then
+  convert "$ICONS/product_logo_32.xpm" "$WORK/usr/share/icons/hicolor/32x32/apps/legsbreaker.png"
+else
+  cp "$ICONS/product_logo_48.png" "$WORK/usr/share/icons/hicolor/32x32/apps/legsbreaker.png"
+fi
 cp "$ICONS/product_logo_48.png"  "$WORK/usr/share/icons/hicolor/48x48/apps/legsbreaker.png"
 cp "$ICONS/product_logo_128.png" "$WORK/usr/share/icons/hicolor/128x128/apps/legsbreaker.png"
 cp "$ICONS/product_logo_256.png" "$WORK/usr/share/icons/hicolor/256x256/apps/legsbreaker.png"
