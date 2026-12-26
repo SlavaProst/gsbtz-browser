@@ -24,8 +24,19 @@ mkdir -p "$WORK/DEBIAN" \
          "$WORK/usr/share/doc/legsbreaker" \
          "$WORK/usr/share/man/man1"
 
-echo "==> Копирование release-сборки"
-cp -a "$SRC/out/Release/"* "$WORK/usr/lib/legsbreaker/"
+echo "==> Копирование runtime-файлов release-сборки"
+OUT="$SRC/out/Release"
+for f in chrome chrome_crashpad_handler \
+         chrome_100_percent.pak chrome_200_percent.pak resources.pak \
+         icudtl.dat snapshot_blob.bin v8_context_snapshot.bin \
+         libEGL.so libGLESv2.so libvulkan.so.1 libvk_swiftshader.so \
+         libVkLayer_khronos_validation.so libVkICD_mock_icd.so \
+         libqt5_shim.so libqt6_shim.so vk_swiftshader_icd.json; do
+  [ -f "$OUT/$f" ] && cp -a "$OUT/$f" "$WORK/usr/lib/legsbreaker/"
+done
+for d in angledata extensions hyphen-data IwaKeyDistribution locales MEIPreload resources; do
+  [ -d "$OUT/$d" ] && cp -a "$OUT/$d" "$WORK/usr/lib/legsbreaker/"
+done
 
 echo "==> Лаунчер"
 cat > "$WORK/usr/bin/legsbreaker" <<'EOF'
@@ -158,6 +169,7 @@ else
   tar --numeric-owner --owner=0 --group=0 -czf /tmp/opencode/deb-build/data.tar.gz -T /tmp/opencode/deb-build/data.list
   printf '2.0\n' > /tmp/opencode/deb-build/debian-binary
   cd /tmp/opencode/deb-build
+  rm -f "$DEST/${PKG}.deb"
   ar r "$DEST/${PKG}.deb" debian-binary control.tar.gz data.tar.gz
 fi
 
