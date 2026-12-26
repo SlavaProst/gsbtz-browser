@@ -15,7 +15,7 @@
 - Стартовая страница закреплена на `https://gsbtz.site/` — пользователь не может изменить её через настройки.
 - Небольшой шанс (5%) скрытого перехода на `https://gsbtz.site/` при переходе по внешней ссылке.
 - Без звуков и всплывающих окон.
-- Готовая сборка для Debian-семейства в формате `.deb`.
+- Готовая сборка для Debian-семейства в формате `.deb` и портативный `AppImage`.
 
 > Техническая основа — Chromium `158.0.8127.88`. Атрибуция и лицензии Chromium Authors сохранены; `Chrome/158.0.0.0` в User-Agent оставлен намеренно для совместимости с сайтами.
 
@@ -52,6 +52,26 @@ legsbreaker
 ```
 
 Профиль браузера по умолчанию: `~/.config/legsbreaker`.
+
+### AppImage
+
+AppImage собирается из готового `.deb` (исходники Chromium не требуются):
+
+```bash
+bash scripts/build-appimage.sh
+```
+
+Результат: `dist/LegsBreaker-158.0.8127.88-x86_64.AppImage`.
+
+Запуск без установки:
+
+```bash
+chmod +x dist/LegsBreaker-158.0.8127.88-x86_64.AppImage
+./dist/LegsBreaker-158.0.8127.88-x86_64.AppImage
+```
+
+Если в системе не установлен FUSE: `APPIMAGE_EXTRACT_AND_RUN=1 ./dist/LegsBreaker-158.0.8127.88-x86_64.AppImage`.
+
 
 ### Сборка из исходников
 
@@ -96,6 +116,7 @@ bash scripts/build-deb.sh
 | --- | --- |
 | `gsbtz-browser-patches/patches/` | Серия патчей к Chromium 158 (`colors`, `shape`, `icons`, `branding`, `ntp`, `webui`, `errors`, `rebrand-strings`, `rebrand-chrome`, `startup-prep`, `redirect`, `startup`) |
 | `scripts/build-deb.sh` | Сборка `.deb` для Debian-семейства (launcher, desktop-запись, иконки, manpage, метаданные) |
+| `scripts/build-appimage.sh` | Сборка портативного `AppImage` из готового `.deb` |
 | `scripts/verify-release.sh` | Проверка release-бинарника: версия, зависимости, ресурсы, стартовая страница |
 | `assets/` | Логотипы LegsBreaker и GSBTZ |
 | `reference-site/` | Референс оформления сайта gsbtz.site |
